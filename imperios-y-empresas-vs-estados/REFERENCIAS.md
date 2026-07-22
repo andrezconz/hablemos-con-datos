@@ -1,4 +1,4 @@
-# Referencias — Episodio 5 (pendiente)
+# Referencias — Imperios, fragmentación y empresas vs. estados
 
 ## Imperios y fragmentación
 

@@ -1,55 +1,45 @@
 # Hablemos con Datos
 
-Serie de divulgación de machine learning y estadística en español, donde cada episodio introduce una técnica (regresión, selección de variables, clustering, análisis de supervivencia...) usando **siempre datos reales, verificables y citados** — nunca ejemplos de juguete ni cifras inventadas.
+Repositorio de referencia de análisis de machine learning y estadística aplicados a datos públicos reales — pensado para que cualquiera pueda revisar **qué modelo se usó, de dónde salieron los datos, y cómo reproducir el resultado exacto**, sin tener que confiar en la palabra de nadie.
 
-## Principio no negociable del proyecto
+## Principio del proyecto
 
-> Solo se presenta como real lo que efectivamente lo es. Todo lo hipotético, proyectado, estimado o compilado con menor rigor evidencial se etiqueta explícitamente como tal, dentro del guion mismo — no solo en notas internas.
+Todo resultado presentado como real es reproducible desde este repositorio con datos públicos citados. Nada se presenta como hallazgo firme si no lo es: cuando un resultado no es estadísticamente significativo, se reporta igual; cuando un supuesto de un modelo no se cumple, se declara explícitamente; cuando una fuente es una compilación propia en vez de un dataset con una única fuente primaria, se dice y se explica la diferencia de rigor.
 
-Esto se aplica de forma consistente en los cuatro episodios de este repositorio: cuando un resultado no es significativo, se muestra igual; cuando un supuesto estadístico no se cumple, se declara en pantalla; cuando una fuente es una compilación histórica en vez de un dataset académico único, se dice explícitamente y se explica la diferencia.
+## Qué hay en este repositorio
 
-## Estructura del repositorio
-
-Cada carpeta `episodio-NN-*` es autocontenida y reproducible, con la misma organización interna:
-
-```
-episodio-NN-tema/
-├── README.md              ← resumen del episodio, hallazgos reales y cómo reproducir
-├── REFERENCIAS.md          ← todas las fuentes de datos citadas, con enlaces y notas de licencia
-├── guion/                  ← guion completo (video largo) y variantes cortas (TikTok/Reels)
-├── analisis/               ← scripts R/Python que generan los resultados desde cero
-├── datos/                  ← datasets reales usados y tablas de resultados (CSV/JSON)
-└── graficas*/              ← gráficas generadas, en los formatos usados (video, TikTok vertical, YouTube horizontal)
-```
-
-## Episodios
-
-| # | Título | Técnica | Estado |
+| Carpeta | Modelo / técnica | Datos | Estado |
 |---|---|---|---|
-| [01](episodio-01-desarrollo-paises/) | ¿Cómo medirías el desarrollo de un país? | Regresión Lasso, Random Forest | ✅ Completo |
-| [03](episodio-03-tipos-de-pais/) | ¿Existen tipos de países? | K-Means, PCA | ✅ Completo |
-| [04](episodio-04-supervivencia-poder/) | ¿Cuánto dura un gobierno en el poder? | Análisis de supervivencia (Kaplan-Meier, Cox) | ✅ Completo |
-| [05](episodio-05-imperios-empresas-vs-estados-PENDIENTE/) | Empresas vs. estados: robustez económica | Comparación de rankings reales | 🔶 Análisis listo, guion pendiente |
+| [`desarrollo-humano-lasso-randomforest/`](desarrollo-humano-lasso-randomforest/) | Regresión Lasso (`glmnet`), Random Forest | 193 países, 22 indicadores del Banco Mundial + HDI del PNUD | Completo |
+| [`tipos-de-pais-kmeans/`](tipos-de-pais-kmeans/) | K-Means (validado con silueta), PCA | Los mismos 193 países, 21 variables | Completo |
+| [`supervivencia-gobiernos-cox/`](supervivencia-gobiernos-cox/) | Kaplan-Meier, regresión de Cox | Archigos v4.1 — 3.402 episodios de liderazgo, 188 países, 1875–2015 | Completo |
+| [`imperios-y-empresas-vs-estados/`](imperios-y-empresas-vs-estados/) | Comparación de rankings reales (PIB vs. ingresos corporativos) | Banco Mundial (PIB) + Fortune Global 500 / SEC 10-K | Análisis y datos completos; redacción narrativa en curso |
 
-*(No hay episodio 02 publicado como pieza propia — el contenido de selección de variables se cubrió dentro del episodio 01.)*
+Cada carpeta es autocontenida: trae el script que genera el resultado desde cero, los datos de entrada y salida en CSV/JSON, las gráficas generadas, y un `REFERENCIAS.md` con la fuente exacta de cada dato (enlace, licencia, fecha de descarga).
 
-## Cómo reproducir cualquier episodio
+## Cómo reproducir cualquier análisis
 
-Todos los scripts en `analisis/` son R (algunos con un prototipo previo en Python), y todos declaran explícitamente sus fuentes en la cabecera del archivo. Requisitos generales:
+Los scripts son R (algunos con un prototipo previo en Python). Instala las dependencias una vez:
 
 ```r
 install.packages(c("tidyverse", "glmnet", "randomForest", "corrplot", "scales",
                     "ggrepel", "cluster", "haven", "survival", "broom", "countrycode"))
 ```
 
-Corre cada script **desde la carpeta del episodio correspondiente** (los scripts usan rutas relativas a `datos/` y `graficas/`), y con encoding UTF-8 explícito para evitar problemas de acentos en macOS:
+Corre cada script **desde la carpeta correspondiente** (usan rutas relativas a los datos y gráficas de esa misma carpeta), con encoding UTF-8 explícito para evitar que macOS rompa los acentos en las gráficas:
 
 ```bash
-cd episodio-04-supervivencia-poder
-LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript analisis/analisis_supervivencia.R
+cd tipos-de-pais-kmeans
+LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript analisis_kmeans.R
 ```
+
+Cada carpeta trae su propio README con el orden exacto en que correr los scripts cuando hay más de uno.
+
+## Sobre las carpetas `guion/`
+
+Algunas carpetas incluyen, además del análisis, el guion narrativo con el que se presentó el hallazgo en video — se dejan como documentación complementaria de cómo se comunicó cada resultado, no como el organizador principal del repositorio. Lo central de cada carpeta es el análisis: script, datos, gráficas y referencias.
 
 ## Licencia
 
-- **Código** (scripts `.R`/`.py`, guiones, este repositorio en general): MIT — ver [LICENSE](LICENSE).
-- **Datos**: cada `REFERENCIAS.md` de episodio documenta la licencia/términos de uso de la fuente original. Los datasets redistribuidos aquí (Banco Mundial, PNUD/OWID, Archigos) son de acceso público y reutilización permitida citando la fuente; ver el detalle exacto en cada episodio antes de redistribuir a terceros.
+- **Código** (scripts `.R`/`.py`, estructura del repositorio): MIT — ver [LICENSE](LICENSE).
+- **Datos**: cada `REFERENCIAS.md` documenta la licencia/términos de uso de la fuente original. Los datasets redistribuidos aquí (Banco Mundial, PNUD/OWID, Archigos) son de acceso público con reutilización permitida citando la fuente — ver el detalle exacto en cada carpeta antes de redistribuir a terceros.
