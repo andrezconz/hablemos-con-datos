@@ -1,0 +1,165 @@
+<meta charset="utf-8">
+<title>Los 4 tipos de país, según los datos</title>
+<style>
+  :root {
+    --bg: #f6f2e9; --bg-raised: #efe9db; --ink: #171b24; --ink-2: #4c4c48; --muted: #6b6558;
+    --line: #e2dccb;
+    --c1: #1f6f6f; --c1-soft: #dfeae9;
+    --c2: #c0392b; --c2-soft: #f6e2df;
+    --c3: #ab8321; --c3-soft: #f2e8d2;
+    --c4: #6b5b95; --c4-soft: #e7e2ee;
+    --serif: Iowan Old Style, Georgia, "Palatino Linotype", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif;
+  }
+  :root[data-theme="dark"] {
+    --bg: #14140f; --bg-raised: #1c1c15; --ink: #f1ede1; --ink-2: #c9c4b3; --muted: #948d78;
+    --line: #33301f;
+    --c1: #4fb3ac; --c1-soft: #1c2f2c;
+    --c2: #e08170; --c2-soft: #322220;
+    --c3: #d9b854; --c3-soft: #31291a;
+    --c4: #a998cf; --c4-soft: #262137;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #14140f; --bg-raised: #1c1c15; --ink: #f1ede1; --ink-2: #c9c4b3; --muted: #948d78;
+      --line: #33301f;
+      --c1: #4fb3ac; --c1-soft: #1c2f2c;
+      --c2: #e08170; --c2-soft: #322220;
+      --c3: #d9b854; --c3-soft: #31291a;
+      --c4: #a998cf; --c4-soft: #262137;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); }
+  body { padding: 0 0 80px; }
+  .mono { font-variant-numeric: tabular-nums; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+  header.hero { padding: 72px 0 40px; border-bottom: 1px solid var(--line); }
+  .eyebrow { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin: 0 0 16px; }
+  h1 { font-family: var(--serif); font-size: clamp(32px, 6vw, 50px); line-height: 1.08; margin: 0 0 20px; letter-spacing: -0.01em; text-wrap: balance; }
+  p.dek { font-size: 17px; line-height: 1.6; color: var(--ink-2); max-width: 58ch; margin: 0 0 8px; }
+  p.method { font-size: 13px; line-height: 1.6; color: var(--muted); max-width: 60ch; margin-top: 20px; padding-top: 20px; border-top: 1px dashed var(--line); }
+
+  .stat-row { display: flex; gap: 28px; margin: 28px 0 4px; flex-wrap: wrap; }
+  .stat-row .stat b { font-family: var(--serif); font-size: 26px; display: block; line-height: 1; }
+  .stat-row .stat span { font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+
+  section.cluster { margin-top: 56px; }
+  .cluster-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 6px; }
+  .cluster-num { font-family: var(--serif); font-size: 15px; font-weight: 700; color: var(--accent); border: 1.5px solid var(--accent); border-radius: 999px; width: 30px; height: 30px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .cluster-head h2 { font-family: var(--serif); font-size: clamp(24px, 4vw, 32px); margin: 0; letter-spacing: -0.01em; }
+  .cluster-tagline { font-size: 14.5px; color: var(--ink-2); margin: 0 0 20px 46px; line-height: 1.5; max-width: 56ch; }
+
+  .metric-strip { display: flex; gap: 10px; flex-wrap: wrap; margin: 0 0 18px 46px; }
+  .metric-chip { background: var(--accent-soft); border-radius: 8px; padding: 9px 14px; min-width: 128px; }
+  .metric-chip .v { font-family: var(--serif); font-size: 19px; color: var(--accent-dark, var(--ink)); line-height: 1.1; }
+  .metric-chip .l { font-size: 10.5px; color: var(--ink-2); margin-top: 2px; }
+
+  .country-box { margin-left: 46px; background: var(--bg-raised); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; }
+  .country-box .n { font-size: 12px; color: var(--muted); margin-bottom: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+  .chip { font-size: 13px; background: var(--bg); border: 1px solid var(--line); border-radius: 999px; padding: 4px 11px; color: var(--ink); white-space: nowrap; }
+  .chip.top { border-color: var(--accent); color: var(--accent-dark, var(--ink)); font-weight: 600; }
+
+  section.cluster[data-c="1"] { --accent: var(--c1); --accent-soft: var(--c1-soft); }
+  section.cluster[data-c="2"] { --accent: var(--c2); --accent-soft: var(--c2-soft); }
+  section.cluster[data-c="3"] { --accent: var(--c3); --accent-soft: var(--c3-soft); }
+  section.cluster[data-c="4"] { --accent: var(--c4); --accent-soft: var(--c4-soft); }
+
+  footer.note { margin: 64px 24px 0; max-width: 760px; margin-left: auto; margin-right: auto; padding-top: 24px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); line-height: 1.7; }
+  footer.note b { color: var(--ink-2); }
+
+  @media (max-width: 560px) {
+    .cluster-tagline, .metric-strip, .country-box { margin-left: 0; }
+  }
+</style>
+
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Hablemos con Datos · Episodio 3</p>
+    <h1>Los cuatro tipos de país que encontró el algoritmo</h1>
+    <p class="dek">193 países reales, agrupados por K-Means usando 21 variables reales del Banco Mundial — sin usar el Índice de Desarrollo Humano para formar los grupos. El HDI se muestra después, solo como chequeo.</p>
+    <div class="stat-row">
+      <div class="stat"><b>193</b><span>Países reales</span></div>
+      <div class="stat"><b>21</b><span>Variables usadas</span></div>
+      <div class="stat"><b>4</b><span>Grupos (k=4)</span></div>
+      <div class="stat"><b>0.192</b><span>Silueta (k=4)</span></div>
+    </div>
+    <p class="method">Nota metodológica: la separación estadísticamente más limpia es en solo 2 grupos (silueta 0.272 — ver Episodio 3 completo). Esta versión de 4 grupos tiene una silueta más baja, declarada aquí explícitamente, pero es más útil para ver matices reales entre países.</p>
+  </header>
+
+  <section class="cluster" data-c="1">
+    <div class="cluster-head"><div class="cluster-num">1</div><h2>Los consolidados</h2></div>
+    <p class="cluster-tagline">50 países · HDI real 0.79–0.97 (promedio 0.92). El grupo con mejor calidad regulatoria, mayor control de la corrupción y mayor PIB per cápita de los cuatro — sin excepción.</p>
+    <div class="metric-strip">
+      <div class="metric-chip"><div class="v">z +1.31</div><div class="l">Calidad regulatoria</div></div>
+      <div class="metric-chip"><div class="v">z +1.25</div><div class="l">Efectividad de gobierno</div></div>
+      <div class="metric-chip"><div class="v">z +1.24</div><div class="l">Control de corrupción</div></div>
+      <div class="metric-chip"><div class="v">z +1.23</div><div class="l">PIB per cápita</div></div>
+    </div>
+    <div class="country-box">
+      <div class="n">50 países reales en este grupo</div>
+      <div class="chips">
+        <span class="chip">Islandia</span><span class="chip">Noruega</span><span class="chip">Suiza</span><span class="chip">Dinamarca</span><span class="chip">Alemania</span><span class="chip">Suecia</span><span class="chip">Australia</span><span class="chip">Hong Kong SAR, China</span><span class="chip">Países Bajos</span><span class="chip">Bélgica</span><span class="chip">Irlanda</span><span class="chip">Finlandia</span><span class="chip">Singapur</span><span class="chip">Reino Unido</span><span class="chip">Emiratos Árabes Unidos</span><span class="chip">Canadá</span><span class="chip">Liechtenstein</span><span class="chip">Nueva Zelanda</span><span class="chip">Estados Unidos</span><span class="chip">Corea del Sur</span><span class="chip">Eslovenia</span><span class="chip">Austria</span><span class="chip">Japón</span><span class="chip">Malta</span><span class="chip">Luxemburgo</span><span class="chip">Francia</span><span class="chip">Israel</span><span class="chip">España</span><span class="chip">Chequia</span><span class="chip">Italia</span><span class="chip">San Marino</span><span class="chip">Chipre</span><span class="chip">Grecia</span><span class="chip">Polonia</span><span class="chip">Estonia</span><span class="chip">Arabia Saudita</span><span class="chip">Baréin</span><span class="chip">Lituania</span><span class="chip">Portugal</span><span class="chip">Croacia</span><span class="chip">Letonia</span><span class="chip">Catar</span><span class="chip">Eslovaquia</span><span class="chip">Chile</span><span class="chip">Uruguay</span><span class="chip">Omán</span><span class="chip">Kuwait</span><span class="chip">Brunéi</span><span class="chip">Costa Rica</span><span class="chip">Palaos</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster" data-c="2">
+    <div class="cluster-head"><div class="cluster-num">2</div><h2>Las economías emergentes</h2></div>
+    <p class="cluster-tagline">60 países — el grupo más grande. HDI real 0.51–0.87 (promedio 0.76). Alfabetización y manufactura por encima del promedio mundial, pero Estado de derecho y control de la corrupción claramente por debajo del Grupo 1.</p>
+    <div class="metric-strip">
+      <div class="metric-chip"><div class="v">z +0.52</div><div class="l">Alfabetización adulta</div></div>
+      <div class="metric-chip"><div class="v">z +0.43</div><div class="l">Manufactura % PIB</div></div>
+      <div class="metric-chip"><div class="v">z −0.54</div><div class="l">Control de corrupción</div></div>
+      <div class="metric-chip"><div class="v">z −0.53</div><div class="l">Estado de derecho</div></div>
+    </div>
+    <div class="country-box">
+      <div class="n">60 países reales en este grupo</div>
+      <div class="chips">
+        <span class="chip">Hungría</span><span class="chip">Argentina</span><span class="chip">Turquía</span><span class="chip">Bulgaria</span><span class="chip">Georgia</span><span class="chip">Panamá</span><span class="chip">Kazajistán</span><span class="chip">Serbia</span><span class="chip">Rusia</span><span class="chip">Bielorrusia</span><span class="chip">Malasia</span><span class="chip">Macedonia del Norte</span><span class="chip">Armenia</span><span class="chip">Albania</span><span class="chip">Trinidad y Tobago</span><span class="chip">Bosnia y Herzegovina</span><span class="chip">Irán</span><span class="chip">Tailandia</span><span class="chip">China</span><span class="chip">Perú</span><span class="chip">Azerbaiyán</span><span class="chip">México</span><span class="chip">Colombia</span><span class="chip">Brasil</span><span class="chip">Ucrania</span><span class="chip">Ecuador</span><span class="chip">Rep. Dominicana</span><span class="chip">Sri Lanka</span><span class="chip">Vietnam</span><span class="chip">Turkmenistán</span><span class="chip">Argelia</span><span class="chip">Cuba</span><span class="chip">Paraguay</span><span class="chip">Egipto</span><span class="chip">Jordania</span><span class="chip">Líbano</span><span class="chip">Túnez</span><span class="chip">Sudáfrica</span><span class="chip">Uzbekistán</span><span class="chip">Bolivia</span><span class="chip">Gabón</span><span class="chip">Indonesia</span><span class="chip">Surinam</span><span class="chip">Libia</span><span class="chip">Kirguistán</span><span class="chip">Filipinas</span><span class="chip">Marruecos</span><span class="chip">Venezuela</span><span class="chip">Nicaragua</span><span class="chip">Esuatini</span><span class="chip">Irak</span><span class="chip">Tayikistán</span><span class="chip">India</span><span class="chip">El Salvador</span><span class="chip">Cisjordania y Gaza</span><span class="chip">Guatemala</span><span class="chip">Honduras</span><span class="chip">Nepal</span><span class="chip">Camboya</span><span class="chip">Yibuti</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster" data-c="3">
+    <div class="cluster-head"><div class="cluster-num">3</div><h2>Los estables sin base industrial</h2></div>
+    <p class="cluster-tagline">36 países — el hallazgo más interesante del análisis. HDI real 0.55–0.86 (promedio 0.73, casi igual al Grupo 2), pero con la mayor estabilidad política de los cuatro grupos y la manufactura más baja, por lejos. Muchas islas pequeñas.</p>
+    <div class="metric-strip">
+      <div class="metric-chip"><div class="v">z +0.91</div><div class="l">Estabilidad política</div></div>
+      <div class="metric-chip"><div class="v">z −0.91</div><div class="l">Manufactura % PIB</div></div>
+      <div class="metric-chip"><div class="v">z +0.75</div><div class="l">Gasto en educación</div></div>
+      <div class="metric-chip"><div class="v">z +0.58</div><div class="l">Voz y participación</div></div>
+    </div>
+    <div class="country-box">
+      <div class="n">36 países reales en este grupo</div>
+      <div class="chips">
+        <span class="chip">Montenegro</span><span class="chip">Antigua y Barbuda</span><span class="chip">Seychelles</span><span class="chip">Rumania</span><span class="chip">San Cristóbal y Nieves</span><span class="chip">Bahamas</span><span class="chip">Barbados</span><span class="chip">Mauricio</span><span class="chip">San Vicente y las Granadinas</span><span class="chip">Granada</span><span class="chip">Moldavia</span><span class="chip">Guyana</span><span class="chip">Tonga</span><span class="chip">Maldivas</span><span class="chip">Dominica</span><span class="chip">Santa Lucía</span><span class="chip">Mongolia</span><span class="chip">Islas Marshall</span><span class="chip">Botsuana</span><span class="chip">Fiyi</span><span class="chip">Belice</span><span class="chip">Jamaica</span><span class="chip">Samoa</span><span class="chip">Nauru</span><span class="chip">Bután</span><span class="chip">Tuvalu</span><span class="chip">Cabo Verde</span><span class="chip">Namibia</span><span class="chip">Kiribati</span><span class="chip">Santo Tomé y Príncipe</span><span class="chip">Timor Oriental</span><span class="chip">Ghana</span><span class="chip">Vanuatu</span><span class="chip">Micronesia</span><span class="chip">Islas Salomón</span><span class="chip">Lesoto</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="cluster" data-c="4">
+    <div class="cluster-head"><div class="cluster-num">4</div><h2>Los rezagados estructurales</h2></div>
+    <p class="cluster-tagline">46 países. HDI real 0.39–0.69 (promedio 0.53), el más bajo de los cuatro. Menor acceso a internet y a educación secundaria/terciaria, mayor mortalidad infantil y fertilidad — casi todos en África subsahariana, más algunos países en conflicto.</p>
+    <div class="metric-strip">
+      <div class="metric-chip"><div class="v">z −1.49</div><div class="l">Uso de internet</div></div>
+      <div class="metric-chip"><div class="v">z −1.39</div><div class="l">Matrícula secundaria</div></div>
+      <div class="metric-chip"><div class="v">z +1.39</div><div class="l">Mortalidad infantil</div></div>
+      <div class="metric-chip"><div class="v">z +1.38</div><div class="l">Natalidad</div></div>
+    </div>
+    <div class="country-box">
+      <div class="n">46 países reales en este grupo</div>
+      <div class="chips">
+        <span class="chip">Bangladés</span><span class="chip">Guinea Ecuatorial</span><span class="chip">Congo (Rep.)</span><span class="chip">Kenia</span><span class="chip">Laos</span><span class="chip">Angola</span><span class="chip">Myanmar</span><span class="chip">Comoras</span><span class="chip">Zimbabue</span><span class="chip">Zambia</span><span class="chip">Camerún</span><span class="chip">Costa de Marfil</span><span class="chip">Uganda</span><span class="chip">Ruanda</span><span class="chip">Papúa Nueva Guinea</span><span class="chip">Togo</span><span class="chip">Siria</span><span class="chip">Mauritania</span><span class="chip">Nigeria</span><span class="chip">Tanzania</span><span class="chip">Haití</span><span class="chip">Pakistán</span><span class="chip">Senegal</span><span class="chip">Gambia</span><span class="chip">Congo (Rep. Dem.)</span><span class="chip">Malaui</span><span class="chip">Benín</span><span class="chip">Guinea-Bisáu</span><span class="chip">Sudán</span><span class="chip">Liberia</span><span class="chip">Eritrea</span><span class="chip">Guinea</span><span class="chip">Etiopía</span><span class="chip">Afganistán</span><span class="chip">Mozambique</span><span class="chip">Madagascar</span><span class="chip">Yemen</span><span class="chip">Sierra Leona</span><span class="chip">Burkina Faso</span><span class="chip">Burundi</span><span class="chip">Malí</span><span class="chip">Níger</span><span class="chip">Chad</span><span class="chip">Rep. Centroafricana</span><span class="chip">Somalia</span><span class="chip">Sudán del Sur</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="note">
+    <p><b>Fuente:</b> Banco Mundial (World Development Indicators, Worldwide Governance Indicators) y PNUD (HDI, vía Our World in Data). Análisis propio: K-Means sobre 21 variables reales estandarizadas, k=4, validado por coeficiente de silueta. El HDI no se usó para formar los grupos — se muestra únicamente como chequeo posterior.</p>
+    <p><b>Nota sobre los nombres de país:</b> se usan los nombres tal como aparecen en la fuente del Banco Mundial, traducidos al español; territorios y casos especiales (p. ej. Hong Kong SAR, Cisjordania y Gaza) se mantienen con su denominación original de la fuente.</p>
+    <p><b>Nota sobre los z-scores:</b> miden cuántas desviaciones estándar está cada grupo por encima (+) o por debajo (−) del promedio mundial en esa variable, calculado sobre los 193 países del análisis.</p>
+  </footer>
+</div>

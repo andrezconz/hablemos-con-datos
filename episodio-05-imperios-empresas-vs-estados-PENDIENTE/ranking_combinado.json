@@ -1,0 +1,1082 @@
+[
+ {
+  "nombre": "United States",
+  "valor": 30769.7,
+  "tipo": "país"
+ },
+ {
+  "nombre": "China",
+  "valor": 19498.0393880426,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Germany",
+  "valor": 5050.92292504705,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Japan",
+  "valor": 4435.16299997694,
+  "tipo": "país"
+ },
+ {
+  "nombre": "United Kingdom",
+  "valor": 4002.5875418460096,
+  "tipo": "país"
+ },
+ {
+  "nombre": "India",
+  "valor": 3956.0671157716297,
+  "tipo": "país"
+ },
+ {
+  "nombre": "France",
+  "valor": 3366.31592744733,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Russian Federation",
+  "valor": 2561.31016935874,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Italy",
+  "valor": 2551.55695410035,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Canada",
+  "valor": 2319.8997724259198,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Brazil",
+  "valor": 2279.9200924921297,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Spain",
+  "valor": 1906.45330998588,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Korea, Rep.",
+  "valor": 1872.37496155315,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Mexico",
+  "valor": 1832.64136477552,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Australia",
+  "valor": 1798.51893368921,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Turkiye",
+  "valor": 1597.293229287,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Indonesia",
+  "valor": 1445.6425841638102,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Netherlands",
+  "valor": 1332.76765110039,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Saudi Arabia",
+  "valor": 1276.94293333333,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Switzerland",
+  "valor": 1043.5298992509202,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Poland",
+  "valor": 1035.49178419744,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Belgium",
+  "valor": 725.466462859646,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Ireland",
+  "valor": 721.701359046313,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Argentina",
+  "valor": 683.097891618597,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Sweden",
+  "valor": 668.9986640820811,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Walmart",
+  "valor": 648.125,
+  "tipo": "empresa"
+ },
+ {
+  "nombre": "Israel",
+  "valor": 610.777842873595,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Singapore",
+  "valor": 603.869516998738,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Austria",
+  "valor": 579.470021095418,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Thailand",
+  "valor": 577.009981112015,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Amazon",
+  "valor": 574.785,
+  "tipo": "empresa"
+ },
+ {
+  "nombre": "United Arab Emirates",
+  "valor": 552.3249190958719,
+  "tipo": "país"
+ },
+ {
+  "nombre": "State Grid (China)",
+  "valor": 546.0,
+  "tipo": "empresa"
+ },
+ {
+  "nombre": "Norway",
+  "valor": 530.755719438879,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Viet Nam",
+  "valor": 514.697215165065,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Saudi Aramco",
+  "valor": 494.89,
+  "tipo": "empresa"
+ },
+ {
+  "nombre": "Philippines",
+  "valor": 487.086123720417,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Malaysia",
+  "valor": 472.193128644597,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Denmark",
+  "valor": 462.526660468393,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Colombia",
+  "valor": 457.41003420252304,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Bangladesh",
+  "valor": 456.319229255578,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Romania",
+  "valor": 428.677977854826,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Hong Kong SAR, China",
+  "valor": 427.310315921993,
+  "tipo": "país"
+ },
+ {
+  "nombre": "South Africa",
+  "valor": 427.184325997307,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Pakistan",
+  "valor": 407.307214476222,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Apple",
+  "valor": 391.035,
+  "tipo": "empresa"
+ },
+ {
+  "nombre": "Czechia",
+  "valor": 391.02696280047496,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Egypt, Arab Rep.",
+  "valor": 365.254630179737,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Iran, Islamic Rep.",
+  "valor": 362.682115433364,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Chile",
+  "valor": 357.371159574862,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Portugal",
+  "valor": 346.639825141821,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Peru",
+  "valor": 334.854659181893,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Finland",
+  "valor": 317.039368819607,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Kazakhstan",
+  "valor": 306.239209650024,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Nigeria",
+  "valor": 290.794361542112,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Algeria",
+  "valor": 287.03122598773604,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Greece",
+  "valor": 280.63552132444096,
+  "tipo": "país"
+ },
+ {
+  "nombre": "New Zealand",
+  "valor": 264.057413739965,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Iraq",
+  "valor": 254.367293538462,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Hungary",
+  "valor": 246.490213513054,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Qatar",
+  "valor": 215.559615384615,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Ukraine",
+  "valor": 214.23331278439701,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Morocco",
+  "valor": 182.37425061228,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Kuwait",
+  "valor": 157.209026926418,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Slovak Republic",
+  "valor": 154.530066506895,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Uzbekistan",
+  "valor": 147.038081129405,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Kenya",
+  "valor": 135.941278878815,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Bulgaria",
+  "valor": 130.777235529606,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Ecuador",
+  "valor": 130.3205604,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Puerto Rico (US)",
+  "valor": 129.368484,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Dominican Republic",
+  "valor": 127.407463759043,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Ethiopia",
+  "valor": 126.358758448356,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Guatemala",
+  "valor": 123.306008821471,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Angola",
+  "valor": 122.174889423635,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Ghana",
+  "valor": 114.20990527871699,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Oman",
+  "valor": 109.60478069623,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Sri Lanka",
+  "valor": 108.825231671196,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Cuba",
+  "valor": 107.352,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Croatia",
+  "valor": 105.060182186274,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Costa Rica",
+  "valor": 102.904921157478,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Luxembourg",
+  "valor": 101.157829491107,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Serbia",
+  "valor": 99.9533244729042,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Cote d'Ivoire",
+  "valor": 99.7735556661988,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Venezuela, RB",
+  "valor": 99.6612441556306,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Lithuania",
+  "valor": 95.2101508183512,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Belarus",
+  "valor": 93.397215864198,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Congo, Dem. Rep.",
+  "valor": 91.0305313169936,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Panama",
+  "valor": 90.4626,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Tanzania",
+  "valor": 90.1434960904411,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Uruguay",
+  "valor": 85.3476962776859,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Myanmar",
+  "valor": 81.6657738095238,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Slovenia",
+  "valor": 79.64820497936181,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Azerbaijan",
+  "valor": 75.9376470588235,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Bolivia",
+  "valor": 64.7689475253256,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Uganda",
+  "valor": 61.985829288149596,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Jordan",
+  "valor": 61.6100525352113,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Sudan",
+  "valor": 60.1626345744689,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Cameroon",
+  "valor": 58.933453923761,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Tunisia",
+  "valor": 57.5028365480878,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Macao SAR, China",
+  "valor": 52.061007670169,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Cambodia",
+  "valor": 51.2670658429641,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Zimbabwe",
+  "valor": 51.2156439055886,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Turkmenistan",
+  "valor": 49.828621355651606,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Paraguay",
+  "valor": 49.2782275543339,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Bahrain",
+  "valor": 48.9657255319149,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Latvia",
+  "valor": 48.6188691603254,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Libya",
+  "valor": 48.0989096136316,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Estonia",
+  "valor": 47.0308337985866,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Nepal",
+  "valor": 45.4898102831132,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Cyprus",
+  "valor": 41.2257872473309,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Honduras",
+  "valor": 39.6014091033005,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Iceland",
+  "valor": 38.582528789003305,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Georgia",
+  "valor": 38.1436128551367,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Senegal",
+  "valor": 37.0065362383731,
+  "tipo": "país"
+ },
+ {
+  "nombre": "El Salvador",
+  "valor": 36.70811,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Bosnia and Herzegovina",
+  "valor": 32.599982936393104,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Papua New Guinea",
+  "valor": 32.4986586538415,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Haiti",
+  "valor": 32.0772784092339,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Albania",
+  "valor": 30.5401882713421,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Mali",
+  "valor": 30.0691485807688,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Armenia",
+  "valor": 29.2434528823545,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Zambia",
+  "valor": 28.8798062201264,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Guinea",
+  "valor": 28.3460247532924,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Malta",
+  "valor": 27.771821560941103,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Burkina Faso",
+  "valor": 27.6272974613181,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Guyana",
+  "valor": 27.0974772182254,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Lebanon",
+  "valor": 25.971643441340802,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Trinidad and Tobago",
+  "valor": 25.942749718468498,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Mongolia",
+  "valor": 25.369107325454898,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Benin",
+  "valor": 24.5664209035337,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Syrian Arab Republic",
+  "valor": 23.7376346443994,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Jamaica",
+  "valor": 22.7049032175631,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Kyrgyz Republic",
+  "valor": 22.6237520954613,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Mozambique",
+  "valor": 22.3379970461913,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Nicaragua",
+  "valor": 22.237167113091598,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Niger",
+  "valor": 21.646191388250703,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Chad",
+  "valor": 21.4728352254338,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Gabon",
+  "valor": 21.4271193232764,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Moldova",
+  "valor": 20.3517962752943,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Botswana",
+  "valor": 19.9284798394476,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Madagascar",
+  "valor": 19.620352035789903,
+  "tipo": "país"
+ },
+ {
+  "nombre": "North Macedonia",
+  "valor": 19.1011998170174,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Lao PDR",
+  "valor": 18.302970218590197,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Afghanistan",
+  "valor": 17.7785088757396,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Tajikistan",
+  "valor": 17.6606265624832,
+  "tipo": "país"
+ },
+ {
+  "nombre": "West Bank and Gaza",
+  "valor": 17.1671,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Rwanda",
+  "valor": 16.3721329902271,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Congo, Rep.",
+  "valor": 16.306633778765,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Mauritius",
+  "valor": 16.1578044917614,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Bahamas, The",
+  "valor": 15.8328,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Namibia",
+  "valor": 15.0803406535276,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Brunei Darussalam",
+  "valor": 15.0319809941121,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Malawi",
+  "valor": 14.918276698303,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Somalia, Fed. Rep.",
+  "valor": 12.9952000002658,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Equatorial Guinea",
+  "valor": 12.8232104259217,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Channel Islands",
+  "valor": 12.5073208383932,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Kosovo",
+  "valor": 12.4564033068191,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Togo",
+  "valor": 11.8899490674697,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Mauritania",
+  "valor": 11.679910946437099,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Monaco",
+  "valor": 11.125788838281201,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Montenegro",
+  "valor": 9.232801464792571,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Bermuda",
+  "valor": 9.194499,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Liechtenstein",
+  "valor": 8.905764270405399,
+  "tipo": "país"
+ },
+ {
+  "nombre": "New Caledonia",
+  "valor": 8.54891938712607,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Barbados",
+  "valor": 8.01655,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Cayman Islands",
+  "valor": 7.76533650534319,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Maldives",
+  "valor": 7.7410668606337,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Isle of Man",
+  "valor": 7.57612993279381,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Sierra Leone",
+  "valor": 7.46415790443509,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Guam",
+  "valor": 6.91,
+  "tipo": "país"
+ },
+ {
+  "nombre": "French Polynesia",
+  "valor": 6.32371635505009,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Fiji",
+  "valor": 6.19801306206553,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Liberia",
+  "valor": 5.2459389,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Eswatini",
+  "valor": 5.16067961281734,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Virgin Islands (U.S.)",
+  "valor": 4.672,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Djibouti",
+  "valor": 4.62453309231886,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Suriname",
+  "valor": 4.52365779686421,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Andorra",
+  "valor": 4.500982731807841,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Aruba",
+  "valor": 4.16758807029217,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Faroe Islands",
+  "valor": 4.05293716976536,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Bhutan",
+  "valor": 3.57932014513077,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Curacao",
+  "valor": 3.5611782122905002,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Burundi",
+  "valor": 3.3647138640848797,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Greenland",
+  "valor": 3.3265439743919303,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Belize",
+  "valor": 3.3265,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Central African Republic",
+  "valor": 3.06610922640165,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Cabo Verde",
+  "valor": 3.05663043532463,
+  "tipo": "país"
+ },
+ {
+  "nombre": "St. Lucia",
+  "valor": 2.65644444444444,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Gambia, The",
+  "valor": 2.59367398753306,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Lesotho",
+  "valor": 2.57357292005159,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Guinea-Bissau",
+  "valor": 2.52793027292988,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Seychelles",
+  "valor": 2.38702285348583,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Antigua and Barbuda",
+  "valor": 2.3381962962963,
+  "tipo": "país"
+ },
+ {
+  "nombre": "San Marino",
+  "valor": 2.0272431935116,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Timor-Leste",
+  "valor": 1.9021802578273699,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Sint Maarten (Dutch part)",
+  "valor": 1.8877284804469299,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Comoros",
+  "valor": 1.8149208562702601,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Solomon Islands",
+  "valor": 1.74957244295016,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Turks and Caicos Islands",
+  "valor": 1.745378,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Grenada",
+  "valor": 1.42017322856948,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Vanuatu",
+  "valor": 1.35365884063993,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Samoa",
+  "valor": 1.2879366216461898,
+  "tipo": "país"
+ },
+ {
+  "nombre": "St. Vincent and the Grenadines",
+  "valor": 1.25522222222222,
+  "tipo": "país"
+ },
+ {
+  "nombre": "St. Kitts and Nevis",
+  "valor": 1.18351481481481,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Northern Mariana Islands",
+  "valor": 1.096,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Sao Tome and Principe",
+  "valor": 0.981293586906408,
+  "tipo": "país"
+ },
+ {
+  "nombre": "American Samoa",
+  "valor": 0.871,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Dominica",
+  "valor": 0.723859259259259,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Tonga",
+  "valor": 0.679218218578017,
+  "tipo": "país"
+ },
+ {
+  "nombre": "St. Martin (French part)",
+  "valor": 0.649206262847519,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Micronesia, Fed. Sts.",
+  "valor": 0.5017976,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Kiribati",
+  "valor": 0.34922725415883304,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Palau",
+  "valor": 0.345,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Marshall Islands",
+  "valor": 0.308,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Naoero",
+  "valor": 0.17604004393234599,
+  "tipo": "país"
+ },
+ {
+  "nombre": "Tuvalu",
+  "valor": 0.057345434723498394,
+  "tipo": "país"
+ }
+]

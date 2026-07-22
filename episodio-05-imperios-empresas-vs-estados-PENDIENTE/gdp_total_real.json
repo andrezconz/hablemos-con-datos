@@ -1,0 +1,1268 @@
+[
+ {
+  "iso3": "USA",
+  "country": "United States",
+  "gdp_usd": 30769700000000,
+  "year": 2025
+ },
+ {
+  "iso3": "CHN",
+  "country": "China",
+  "gdp_usd": 19498039388042.6,
+  "year": 2025
+ },
+ {
+  "iso3": "DEU",
+  "country": "Germany",
+  "gdp_usd": 5050922925047.05,
+  "year": 2025
+ },
+ {
+  "iso3": "JPN",
+  "country": "Japan",
+  "gdp_usd": 4435162999976.94,
+  "year": 2025
+ },
+ {
+  "iso3": "GBR",
+  "country": "United Kingdom",
+  "gdp_usd": 4002587541846.01,
+  "year": 2025
+ },
+ {
+  "iso3": "IND",
+  "country": "India",
+  "gdp_usd": 3956067115771.63,
+  "year": 2025
+ },
+ {
+  "iso3": "FRA",
+  "country": "France",
+  "gdp_usd": 3366315927447.33,
+  "year": 2025
+ },
+ {
+  "iso3": "RUS",
+  "country": "Russian Federation",
+  "gdp_usd": 2561310169358.74,
+  "year": 2025
+ },
+ {
+  "iso3": "ITA",
+  "country": "Italy",
+  "gdp_usd": 2551556954100.35,
+  "year": 2025
+ },
+ {
+  "iso3": "CAN",
+  "country": "Canada",
+  "gdp_usd": 2319899772425.92,
+  "year": 2025
+ },
+ {
+  "iso3": "BRA",
+  "country": "Brazil",
+  "gdp_usd": 2279920092492.13,
+  "year": 2025
+ },
+ {
+  "iso3": "ESP",
+  "country": "Spain",
+  "gdp_usd": 1906453309985.88,
+  "year": 2025
+ },
+ {
+  "iso3": "KOR",
+  "country": "Korea, Rep.",
+  "gdp_usd": 1872374961553.15,
+  "year": 2025
+ },
+ {
+  "iso3": "MEX",
+  "country": "Mexico",
+  "gdp_usd": 1832641364775.52,
+  "year": 2025
+ },
+ {
+  "iso3": "AUS",
+  "country": "Australia",
+  "gdp_usd": 1798518933689.21,
+  "year": 2025
+ },
+ {
+  "iso3": "TUR",
+  "country": "Turkiye",
+  "gdp_usd": 1597293229287,
+  "year": 2025
+ },
+ {
+  "iso3": "IDN",
+  "country": "Indonesia",
+  "gdp_usd": 1445642584163.81,
+  "year": 2025
+ },
+ {
+  "iso3": "NLD",
+  "country": "Netherlands",
+  "gdp_usd": 1332767651100.39,
+  "year": 2025
+ },
+ {
+  "iso3": "SAU",
+  "country": "Saudi Arabia",
+  "gdp_usd": 1276942933333.33,
+  "year": 2025
+ },
+ {
+  "iso3": "CHE",
+  "country": "Switzerland",
+  "gdp_usd": 1043529899250.92,
+  "year": 2025
+ },
+ {
+  "iso3": "POL",
+  "country": "Poland",
+  "gdp_usd": 1035491784197.44,
+  "year": 2025
+ },
+ {
+  "iso3": "BEL",
+  "country": "Belgium",
+  "gdp_usd": 725466462859.646,
+  "year": 2025
+ },
+ {
+  "iso3": "IRL",
+  "country": "Ireland",
+  "gdp_usd": 721701359046.313,
+  "year": 2025
+ },
+ {
+  "iso3": "ARG",
+  "country": "Argentina",
+  "gdp_usd": 683097891618.597,
+  "year": 2025
+ },
+ {
+  "iso3": "SWE",
+  "country": "Sweden",
+  "gdp_usd": 668998664082.081,
+  "year": 2025
+ },
+ {
+  "iso3": "ISR",
+  "country": "Israel",
+  "gdp_usd": 610777842873.595,
+  "year": 2025
+ },
+ {
+  "iso3": "SGP",
+  "country": "Singapore",
+  "gdp_usd": 603869516998.738,
+  "year": 2025
+ },
+ {
+  "iso3": "AUT",
+  "country": "Austria",
+  "gdp_usd": 579470021095.418,
+  "year": 2025
+ },
+ {
+  "iso3": "THA",
+  "country": "Thailand",
+  "gdp_usd": 577009981112.015,
+  "year": 2025
+ },
+ {
+  "iso3": "ARE",
+  "country": "United Arab Emirates",
+  "gdp_usd": 552324919095.872,
+  "year": 2024
+ },
+ {
+  "iso3": "NOR",
+  "country": "Norway",
+  "gdp_usd": 530755719438.879,
+  "year": 2025
+ },
+ {
+  "iso3": "VNM",
+  "country": "Viet Nam",
+  "gdp_usd": 514697215165.065,
+  "year": 2025
+ },
+ {
+  "iso3": "PHL",
+  "country": "Philippines",
+  "gdp_usd": 487086123720.417,
+  "year": 2025
+ },
+ {
+  "iso3": "MYS",
+  "country": "Malaysia",
+  "gdp_usd": 472193128644.597,
+  "year": 2025
+ },
+ {
+  "iso3": "DNK",
+  "country": "Denmark",
+  "gdp_usd": 462526660468.393,
+  "year": 2025
+ },
+ {
+  "iso3": "COL",
+  "country": "Colombia",
+  "gdp_usd": 457410034202.523,
+  "year": 2025
+ },
+ {
+  "iso3": "BGD",
+  "country": "Bangladesh",
+  "gdp_usd": 456319229255.578,
+  "year": 2025
+ },
+ {
+  "iso3": "ROU",
+  "country": "Romania",
+  "gdp_usd": 428677977854.826,
+  "year": 2025
+ },
+ {
+  "iso3": "HKG",
+  "country": "Hong Kong SAR, China",
+  "gdp_usd": 427310315921.993,
+  "year": 2025
+ },
+ {
+  "iso3": "ZAF",
+  "country": "South Africa",
+  "gdp_usd": 427184325997.307,
+  "year": 2025
+ },
+ {
+  "iso3": "PAK",
+  "country": "Pakistan",
+  "gdp_usd": 407307214476.222,
+  "year": 2025
+ },
+ {
+  "iso3": "CZE",
+  "country": "Czechia",
+  "gdp_usd": 391026962800.475,
+  "year": 2025
+ },
+ {
+  "iso3": "EGY",
+  "country": "Egypt, Arab Rep.",
+  "gdp_usd": 365254630179.737,
+  "year": 2025
+ },
+ {
+  "iso3": "IRN",
+  "country": "Iran, Islamic Rep.",
+  "gdp_usd": 362682115433.364,
+  "year": 2025
+ },
+ {
+  "iso3": "CHL",
+  "country": "Chile",
+  "gdp_usd": 357371159574.862,
+  "year": 2025
+ },
+ {
+  "iso3": "PRT",
+  "country": "Portugal",
+  "gdp_usd": 346639825141.821,
+  "year": 2025
+ },
+ {
+  "iso3": "PER",
+  "country": "Peru",
+  "gdp_usd": 334854659181.893,
+  "year": 2025
+ },
+ {
+  "iso3": "FIN",
+  "country": "Finland",
+  "gdp_usd": 317039368819.607,
+  "year": 2025
+ },
+ {
+  "iso3": "KAZ",
+  "country": "Kazakhstan",
+  "gdp_usd": 306239209650.024,
+  "year": 2025
+ },
+ {
+  "iso3": "NGA",
+  "country": "Nigeria",
+  "gdp_usd": 290794361542.112,
+  "year": 2025
+ },
+ {
+  "iso3": "DZA",
+  "country": "Algeria",
+  "gdp_usd": 287031225987.736,
+  "year": 2025
+ },
+ {
+  "iso3": "GRC",
+  "country": "Greece",
+  "gdp_usd": 280635521324.441,
+  "year": 2025
+ },
+ {
+  "iso3": "NZL",
+  "country": "New Zealand",
+  "gdp_usd": 264057413739.965,
+  "year": 2025
+ },
+ {
+  "iso3": "IRQ",
+  "country": "Iraq",
+  "gdp_usd": 254367293538.462,
+  "year": 2025
+ },
+ {
+  "iso3": "HUN",
+  "country": "Hungary",
+  "gdp_usd": 246490213513.054,
+  "year": 2025
+ },
+ {
+  "iso3": "QAT",
+  "country": "Qatar",
+  "gdp_usd": 215559615384.615,
+  "year": 2025
+ },
+ {
+  "iso3": "UKR",
+  "country": "Ukraine",
+  "gdp_usd": 214233312784.397,
+  "year": 2025
+ },
+ {
+  "iso3": "MAR",
+  "country": "Morocco",
+  "gdp_usd": 182374250612.28,
+  "year": 2025
+ },
+ {
+  "iso3": "KWT",
+  "country": "Kuwait",
+  "gdp_usd": 157209026926.418,
+  "year": 2025
+ },
+ {
+  "iso3": "SVK",
+  "country": "Slovak Republic",
+  "gdp_usd": 154530066506.895,
+  "year": 2025
+ },
+ {
+  "iso3": "UZB",
+  "country": "Uzbekistan",
+  "gdp_usd": 147038081129.405,
+  "year": 2025
+ },
+ {
+  "iso3": "KEN",
+  "country": "Kenya",
+  "gdp_usd": 135941278878.815,
+  "year": 2025
+ },
+ {
+  "iso3": "BGR",
+  "country": "Bulgaria",
+  "gdp_usd": 130777235529.606,
+  "year": 2025
+ },
+ {
+  "iso3": "ECU",
+  "country": "Ecuador",
+  "gdp_usd": 130320560400,
+  "year": 2025
+ },
+ {
+  "iso3": "PRI",
+  "country": "Puerto Rico (US)",
+  "gdp_usd": 129368484000,
+  "year": 2025
+ },
+ {
+  "iso3": "DOM",
+  "country": "Dominican Republic",
+  "gdp_usd": 127407463759.043,
+  "year": 2025
+ },
+ {
+  "iso3": "ETH",
+  "country": "Ethiopia",
+  "gdp_usd": 126358758448.356,
+  "year": 2025
+ },
+ {
+  "iso3": "GTM",
+  "country": "Guatemala",
+  "gdp_usd": 123306008821.471,
+  "year": 2025
+ },
+ {
+  "iso3": "AGO",
+  "country": "Angola",
+  "gdp_usd": 122174889423.635,
+  "year": 2025
+ },
+ {
+  "iso3": "GHA",
+  "country": "Ghana",
+  "gdp_usd": 114209905278.717,
+  "year": 2025
+ },
+ {
+  "iso3": "OMN",
+  "country": "Oman",
+  "gdp_usd": 109604780696.23,
+  "year": 2025
+ },
+ {
+  "iso3": "LKA",
+  "country": "Sri Lanka",
+  "gdp_usd": 108825231671.196,
+  "year": 2025
+ },
+ {
+  "iso3": "CUB",
+  "country": "Cuba",
+  "gdp_usd": 107352000000,
+  "year": 2020
+ },
+ {
+  "iso3": "HRV",
+  "country": "Croatia",
+  "gdp_usd": 105060182186.274,
+  "year": 2025
+ },
+ {
+  "iso3": "CRI",
+  "country": "Costa Rica",
+  "gdp_usd": 102904921157.478,
+  "year": 2025
+ },
+ {
+  "iso3": "LUX",
+  "country": "Luxembourg",
+  "gdp_usd": 101157829491.107,
+  "year": 2025
+ },
+ {
+  "iso3": "SRB",
+  "country": "Serbia",
+  "gdp_usd": 99953324472.9042,
+  "year": 2025
+ },
+ {
+  "iso3": "CIV",
+  "country": "Cote d'Ivoire",
+  "gdp_usd": 99773555666.1988,
+  "year": 2025
+ },
+ {
+  "iso3": "VEN",
+  "country": "Venezuela, RB",
+  "gdp_usd": 99661244155.6306,
+  "year": 2025
+ },
+ {
+  "iso3": "LTU",
+  "country": "Lithuania",
+  "gdp_usd": 95210150818.3512,
+  "year": 2025
+ },
+ {
+  "iso3": "BLR",
+  "country": "Belarus",
+  "gdp_usd": 93397215864.198,
+  "year": 2025
+ },
+ {
+  "iso3": "COD",
+  "country": "Congo, Dem. Rep.",
+  "gdp_usd": 91030531316.9936,
+  "year": 2025
+ },
+ {
+  "iso3": "PAN",
+  "country": "Panama",
+  "gdp_usd": 90462600000,
+  "year": 2025
+ },
+ {
+  "iso3": "TZA",
+  "country": "Tanzania",
+  "gdp_usd": 90143496090.4411,
+  "year": 2025
+ },
+ {
+  "iso3": "URY",
+  "country": "Uruguay",
+  "gdp_usd": 85347696277.6859,
+  "year": 2025
+ },
+ {
+  "iso3": "MMR",
+  "country": "Myanmar",
+  "gdp_usd": 81665773809.5238,
+  "year": 2025
+ },
+ {
+  "iso3": "SVN",
+  "country": "Slovenia",
+  "gdp_usd": 79648204979.3618,
+  "year": 2025
+ },
+ {
+  "iso3": "AZE",
+  "country": "Azerbaijan",
+  "gdp_usd": 75937647058.8235,
+  "year": 2025
+ },
+ {
+  "iso3": "BOL",
+  "country": "Bolivia",
+  "gdp_usd": 64768947525.3256,
+  "year": 2025
+ },
+ {
+  "iso3": "UGA",
+  "country": "Uganda",
+  "gdp_usd": 61985829288.1496,
+  "year": 2025
+ },
+ {
+  "iso3": "JOR",
+  "country": "Jordan",
+  "gdp_usd": 61610052535.2113,
+  "year": 2025
+ },
+ {
+  "iso3": "SDN",
+  "country": "Sudan",
+  "gdp_usd": 60162634574.4689,
+  "year": 2025
+ },
+ {
+  "iso3": "CMR",
+  "country": "Cameroon",
+  "gdp_usd": 58933453923.761,
+  "year": 2025
+ },
+ {
+  "iso3": "TUN",
+  "country": "Tunisia",
+  "gdp_usd": 57502836548.0878,
+  "year": 2025
+ },
+ {
+  "iso3": "MAC",
+  "country": "Macao SAR, China",
+  "gdp_usd": 52061007670.169,
+  "year": 2025
+ },
+ {
+  "iso3": "KHM",
+  "country": "Cambodia",
+  "gdp_usd": 51267065842.9641,
+  "year": 2025
+ },
+ {
+  "iso3": "ZWE",
+  "country": "Zimbabwe",
+  "gdp_usd": 51215643905.5886,
+  "year": 2025
+ },
+ {
+  "iso3": "TKM",
+  "country": "Turkmenistan",
+  "gdp_usd": 49828621355.6516,
+  "year": 2025
+ },
+ {
+  "iso3": "PRY",
+  "country": "Paraguay",
+  "gdp_usd": 49278227554.3339,
+  "year": 2025
+ },
+ {
+  "iso3": "BHR",
+  "country": "Bahrain",
+  "gdp_usd": 48965725531.9149,
+  "year": 2025
+ },
+ {
+  "iso3": "LVA",
+  "country": "Latvia",
+  "gdp_usd": 48618869160.3254,
+  "year": 2025
+ },
+ {
+  "iso3": "LBY",
+  "country": "Libya",
+  "gdp_usd": 48098909613.6316,
+  "year": 2025
+ },
+ {
+  "iso3": "EST",
+  "country": "Estonia",
+  "gdp_usd": 47030833798.5866,
+  "year": 2025
+ },
+ {
+  "iso3": "NPL",
+  "country": "Nepal",
+  "gdp_usd": 45489810283.1132,
+  "year": 2025
+ },
+ {
+  "iso3": "CYP",
+  "country": "Cyprus",
+  "gdp_usd": 41225787247.3309,
+  "year": 2025
+ },
+ {
+  "iso3": "HND",
+  "country": "Honduras",
+  "gdp_usd": 39601409103.3005,
+  "year": 2025
+ },
+ {
+  "iso3": "ISL",
+  "country": "Iceland",
+  "gdp_usd": 38582528789.0033,
+  "year": 2025
+ },
+ {
+  "iso3": "GEO",
+  "country": "Georgia",
+  "gdp_usd": 38143612855.1367,
+  "year": 2025
+ },
+ {
+  "iso3": "SEN",
+  "country": "Senegal",
+  "gdp_usd": 37006536238.3731,
+  "year": 2025
+ },
+ {
+  "iso3": "SLV",
+  "country": "El Salvador",
+  "gdp_usd": 36708110000,
+  "year": 2025
+ },
+ {
+  "iso3": "BIH",
+  "country": "Bosnia and Herzegovina",
+  "gdp_usd": 32599982936.3931,
+  "year": 2025
+ },
+ {
+  "iso3": "PNG",
+  "country": "Papua New Guinea",
+  "gdp_usd": 32498658653.8415,
+  "year": 2025
+ },
+ {
+  "iso3": "HTI",
+  "country": "Haiti",
+  "gdp_usd": 32077278409.2339,
+  "year": 2025
+ },
+ {
+  "iso3": "ALB",
+  "country": "Albania",
+  "gdp_usd": 30540188271.3421,
+  "year": 2025
+ },
+ {
+  "iso3": "MLI",
+  "country": "Mali",
+  "gdp_usd": 30069148580.7688,
+  "year": 2025
+ },
+ {
+  "iso3": "ARM",
+  "country": "Armenia",
+  "gdp_usd": 29243452882.3545,
+  "year": 2025
+ },
+ {
+  "iso3": "ZMB",
+  "country": "Zambia",
+  "gdp_usd": 28879806220.1264,
+  "year": 2025
+ },
+ {
+  "iso3": "GIN",
+  "country": "Guinea",
+  "gdp_usd": 28346024753.2924,
+  "year": 2025
+ },
+ {
+  "iso3": "MLT",
+  "country": "Malta",
+  "gdp_usd": 27771821560.9411,
+  "year": 2025
+ },
+ {
+  "iso3": "BFA",
+  "country": "Burkina Faso",
+  "gdp_usd": 27627297461.3181,
+  "year": 2025
+ },
+ {
+  "iso3": "GUY",
+  "country": "Guyana",
+  "gdp_usd": 27097477218.2254,
+  "year": 2025
+ },
+ {
+  "iso3": "LBN",
+  "country": "Lebanon",
+  "gdp_usd": 25971643441.3408,
+  "year": 2024
+ },
+ {
+  "iso3": "TTO",
+  "country": "Trinidad and Tobago",
+  "gdp_usd": 25942749718.4685,
+  "year": 2025
+ },
+ {
+  "iso3": "MNG",
+  "country": "Mongolia",
+  "gdp_usd": 25369107325.4549,
+  "year": 2025
+ },
+ {
+  "iso3": "BEN",
+  "country": "Benin",
+  "gdp_usd": 24566420903.5337,
+  "year": 2025
+ },
+ {
+  "iso3": "SYR",
+  "country": "Syrian Arab Republic",
+  "gdp_usd": 23737634644.3994,
+  "year": 2022
+ },
+ {
+  "iso3": "JAM",
+  "country": "Jamaica",
+  "gdp_usd": 22704903217.5631,
+  "year": 2025
+ },
+ {
+  "iso3": "KGZ",
+  "country": "Kyrgyz Republic",
+  "gdp_usd": 22623752095.4613,
+  "year": 2025
+ },
+ {
+  "iso3": "MOZ",
+  "country": "Mozambique",
+  "gdp_usd": 22337997046.1913,
+  "year": 2025
+ },
+ {
+  "iso3": "NIC",
+  "country": "Nicaragua",
+  "gdp_usd": 22237167113.0916,
+  "year": 2025
+ },
+ {
+  "iso3": "NER",
+  "country": "Niger",
+  "gdp_usd": 21646191388.2507,
+  "year": 2025
+ },
+ {
+  "iso3": "TCD",
+  "country": "Chad",
+  "gdp_usd": 21472835225.4338,
+  "year": 2025
+ },
+ {
+  "iso3": "GAB",
+  "country": "Gabon",
+  "gdp_usd": 21427119323.2764,
+  "year": 2025
+ },
+ {
+  "iso3": "MDA",
+  "country": "Moldova",
+  "gdp_usd": 20351796275.2943,
+  "year": 2025
+ },
+ {
+  "iso3": "BWA",
+  "country": "Botswana",
+  "gdp_usd": 19928479839.4476,
+  "year": 2025
+ },
+ {
+  "iso3": "MDG",
+  "country": "Madagascar",
+  "gdp_usd": 19620352035.7899,
+  "year": 2025
+ },
+ {
+  "iso3": "MKD",
+  "country": "North Macedonia",
+  "gdp_usd": 19101199817.0174,
+  "year": 2025
+ },
+ {
+  "iso3": "LAO",
+  "country": "Lao PDR",
+  "gdp_usd": 18302970218.5902,
+  "year": 2025
+ },
+ {
+  "iso3": "AFG",
+  "country": "Afghanistan",
+  "gdp_usd": 17778508875.7396,
+  "year": 2024
+ },
+ {
+  "iso3": "TJK",
+  "country": "Tajikistan",
+  "gdp_usd": 17660626562.4832,
+  "year": 2025
+ },
+ {
+  "iso3": "PSE",
+  "country": "West Bank and Gaza",
+  "gdp_usd": 17167100000,
+  "year": 2025
+ },
+ {
+  "iso3": "RWA",
+  "country": "Rwanda",
+  "gdp_usd": 16372132990.2271,
+  "year": 2025
+ },
+ {
+  "iso3": "COG",
+  "country": "Congo, Rep.",
+  "gdp_usd": 16306633778.765,
+  "year": 2025
+ },
+ {
+  "iso3": "MUS",
+  "country": "Mauritius",
+  "gdp_usd": 16157804491.7614,
+  "year": 2025
+ },
+ {
+  "iso3": "BHS",
+  "country": "Bahamas, The",
+  "gdp_usd": 15832800000,
+  "year": 2024
+ },
+ {
+  "iso3": "NAM",
+  "country": "Namibia",
+  "gdp_usd": 15080340653.5276,
+  "year": 2025
+ },
+ {
+  "iso3": "BRN",
+  "country": "Brunei Darussalam",
+  "gdp_usd": 15031980994.1121,
+  "year": 2025
+ },
+ {
+  "iso3": "MWI",
+  "country": "Malawi",
+  "gdp_usd": 14918276698.303,
+  "year": 2025
+ },
+ {
+  "iso3": "SOM",
+  "country": "Somalia, Fed. Rep.",
+  "gdp_usd": 12995200000.2658,
+  "year": 2025
+ },
+ {
+  "iso3": "GNQ",
+  "country": "Equatorial Guinea",
+  "gdp_usd": 12823210425.9217,
+  "year": 2025
+ },
+ {
+  "iso3": "CHI",
+  "country": "Channel Islands",
+  "gdp_usd": 12507320838.3932,
+  "year": 2023
+ },
+ {
+  "iso3": "XKX",
+  "country": "Kosovo",
+  "gdp_usd": 12456403306.8191,
+  "year": 2025
+ },
+ {
+  "iso3": "TGO",
+  "country": "Togo",
+  "gdp_usd": 11889949067.4697,
+  "year": 2025
+ },
+ {
+  "iso3": "MRT",
+  "country": "Mauritania",
+  "gdp_usd": 11679910946.4371,
+  "year": 2025
+ },
+ {
+  "iso3": "MCO",
+  "country": "Monaco",
+  "gdp_usd": 11125788838.2812,
+  "year": 2024
+ },
+ {
+  "iso3": "MNE",
+  "country": "Montenegro",
+  "gdp_usd": 9232801464.79257,
+  "year": 2025
+ },
+ {
+  "iso3": "BMU",
+  "country": "Bermuda",
+  "gdp_usd": 9194499000,
+  "year": 2024
+ },
+ {
+  "iso3": "LIE",
+  "country": "Liechtenstein",
+  "gdp_usd": 8905764270.4054,
+  "year": 2024
+ },
+ {
+  "iso3": "NCL",
+  "country": "New Caledonia",
+  "gdp_usd": 8548919387.12607,
+  "year": 2024
+ },
+ {
+  "iso3": "BRB",
+  "country": "Barbados",
+  "gdp_usd": 8016550000,
+  "year": 2025
+ },
+ {
+  "iso3": "CYM",
+  "country": "Cayman Islands",
+  "gdp_usd": 7765336505.34319,
+  "year": 2024
+ },
+ {
+  "iso3": "MDV",
+  "country": "Maldives",
+  "gdp_usd": 7741066860.6337,
+  "year": 2025
+ },
+ {
+  "iso3": "IMN",
+  "country": "Isle of Man",
+  "gdp_usd": 7576129932.79381,
+  "year": 2023
+ },
+ {
+  "iso3": "SLE",
+  "country": "Sierra Leone",
+  "gdp_usd": 7464157904.43509,
+  "year": 2025
+ },
+ {
+  "iso3": "GUM",
+  "country": "Guam",
+  "gdp_usd": 6910000000,
+  "year": 2022
+ },
+ {
+  "iso3": "PYF",
+  "country": "French Polynesia",
+  "gdp_usd": 6323716355.05009,
+  "year": 2024
+ },
+ {
+  "iso3": "FJI",
+  "country": "Fiji",
+  "gdp_usd": 6198013062.06553,
+  "year": 2025
+ },
+ {
+  "iso3": "LBR",
+  "country": "Liberia",
+  "gdp_usd": 5245938900,
+  "year": 2025
+ },
+ {
+  "iso3": "SWZ",
+  "country": "Eswatini",
+  "gdp_usd": 5160679612.81734,
+  "year": 2025
+ },
+ {
+  "iso3": "VIR",
+  "country": "Virgin Islands (U.S.)",
+  "gdp_usd": 4672000000,
+  "year": 2022
+ },
+ {
+  "iso3": "DJI",
+  "country": "Djibouti",
+  "gdp_usd": 4624533092.31886,
+  "year": 2025
+ },
+ {
+  "iso3": "SUR",
+  "country": "Suriname",
+  "gdp_usd": 4523657796.86421,
+  "year": 2025
+ },
+ {
+  "iso3": "AND",
+  "country": "Andorra",
+  "gdp_usd": 4500982731.80784,
+  "year": 2025
+ },
+ {
+  "iso3": "ABW",
+  "country": "Aruba",
+  "gdp_usd": 4167588070.29217,
+  "year": 2024
+ },
+ {
+  "iso3": "FRO",
+  "country": "Faroe Islands",
+  "gdp_usd": 4052937169.76536,
+  "year": 2024
+ },
+ {
+  "iso3": "BTN",
+  "country": "Bhutan",
+  "gdp_usd": 3579320145.13077,
+  "year": 2025
+ },
+ {
+  "iso3": "CUW",
+  "country": "Curacao",
+  "gdp_usd": 3561178212.2905,
+  "year": 2024
+ },
+ {
+  "iso3": "BDI",
+  "country": "Burundi",
+  "gdp_usd": 3364713864.08488,
+  "year": 2025
+ },
+ {
+  "iso3": "GRL",
+  "country": "Greenland",
+  "gdp_usd": 3326543974.39193,
+  "year": 2023
+ },
+ {
+  "iso3": "BLZ",
+  "country": "Belize",
+  "gdp_usd": 3326500000,
+  "year": 2025
+ },
+ {
+  "iso3": "CAF",
+  "country": "Central African Republic",
+  "gdp_usd": 3066109226.40165,
+  "year": 2025
+ },
+ {
+  "iso3": "CPV",
+  "country": "Cabo Verde",
+  "gdp_usd": 3056630435.32463,
+  "year": 2025
+ },
+ {
+  "iso3": "LCA",
+  "country": "St. Lucia",
+  "gdp_usd": 2656444444.44444,
+  "year": 2025
+ },
+ {
+  "iso3": "GMB",
+  "country": "Gambia, The",
+  "gdp_usd": 2593673987.53306,
+  "year": 2025
+ },
+ {
+  "iso3": "LSO",
+  "country": "Lesotho",
+  "gdp_usd": 2573572920.05159,
+  "year": 2025
+ },
+ {
+  "iso3": "GNB",
+  "country": "Guinea-Bissau",
+  "gdp_usd": 2527930272.92988,
+  "year": 2025
+ },
+ {
+  "iso3": "SYC",
+  "country": "Seychelles",
+  "gdp_usd": 2387022853.48583,
+  "year": 2025
+ },
+ {
+  "iso3": "ATG",
+  "country": "Antigua and Barbuda",
+  "gdp_usd": 2338196296.2963,
+  "year": 2025
+ },
+ {
+  "iso3": "SMR",
+  "country": "San Marino",
+  "gdp_usd": 2027243193.5116,
+  "year": 2023
+ },
+ {
+  "iso3": "TLS",
+  "country": "Timor-Leste",
+  "gdp_usd": 1902180257.82737,
+  "year": 2025
+ },
+ {
+  "iso3": "SXM",
+  "country": "Sint Maarten (Dutch part)",
+  "gdp_usd": 1887728480.44693,
+  "year": 2025
+ },
+ {
+  "iso3": "COM",
+  "country": "Comoros",
+  "gdp_usd": 1814920856.27026,
+  "year": 2025
+ },
+ {
+  "iso3": "SLB",
+  "country": "Solomon Islands",
+  "gdp_usd": 1749572442.95016,
+  "year": 2025
+ },
+ {
+  "iso3": "TCA",
+  "country": "Turks and Caicos Islands",
+  "gdp_usd": 1745378000,
+  "year": 2024
+ },
+ {
+  "iso3": "GRD",
+  "country": "Grenada",
+  "gdp_usd": 1420173228.56948,
+  "year": 2025
+ },
+ {
+  "iso3": "VUT",
+  "country": "Vanuatu",
+  "gdp_usd": 1353658840.63993,
+  "year": 2025
+ },
+ {
+  "iso3": "WSM",
+  "country": "Samoa",
+  "gdp_usd": 1287936621.64619,
+  "year": 2025
+ },
+ {
+  "iso3": "VCT",
+  "country": "St. Vincent and the Grenadines",
+  "gdp_usd": 1255222222.22222,
+  "year": 2025
+ },
+ {
+  "iso3": "KNA",
+  "country": "St. Kitts and Nevis",
+  "gdp_usd": 1183514814.81481,
+  "year": 2025
+ },
+ {
+  "iso3": "MNP",
+  "country": "Northern Mariana Islands",
+  "gdp_usd": 1096000000,
+  "year": 2022
+ },
+ {
+  "iso3": "STP",
+  "country": "Sao Tome and Principe",
+  "gdp_usd": 981293586.906408,
+  "year": 2025
+ },
+ {
+  "iso3": "ASM",
+  "country": "American Samoa",
+  "gdp_usd": 871000000,
+  "year": 2022
+ },
+ {
+  "iso3": "DMA",
+  "country": "Dominica",
+  "gdp_usd": 723859259.259259,
+  "year": 2025
+ },
+ {
+  "iso3": "TON",
+  "country": "Tonga",
+  "gdp_usd": 679218218.578017,
+  "year": 2025
+ },
+ {
+  "iso3": "MAF",
+  "country": "St. Martin (French part)",
+  "gdp_usd": 649206262.847519,
+  "year": 2021
+ },
+ {
+  "iso3": "FSM",
+  "country": "Micronesia, Fed. Sts.",
+  "gdp_usd": 501797600,
+  "year": 2025
+ },
+ {
+  "iso3": "KIR",
+  "country": "Kiribati",
+  "gdp_usd": 349227254.158833,
+  "year": 2025
+ },
+ {
+  "iso3": "PLW",
+  "country": "Palau",
+  "gdp_usd": 345000000,
+  "year": 2025
+ },
+ {
+  "iso3": "MHL",
+  "country": "Marshall Islands",
+  "gdp_usd": 308000000,
+  "year": 2025
+ },
+ {
+  "iso3": "NRU",
+  "country": "Naoero",
+  "gdp_usd": 176040043.932346,
+  "year": 2025
+ },
+ {
+  "iso3": "TUV",
+  "country": "Tuvalu",
+  "gdp_usd": 57345434.7234984,
+  "year": 2025
+ }
+]

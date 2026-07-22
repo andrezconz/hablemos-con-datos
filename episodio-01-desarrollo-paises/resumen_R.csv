@@ -1,0 +1,11 @@
+metrica,valor
+n_paises_total,193
+n_paises_modelo,193
+n_variables,22
+r2_pib_hdi_escala_log,0.9
+r2_pib_hdi_escala_cruda,0.445
+lasso_lambda,0.00157
+lasso_n_variables_no_cero,16
+rf_r2_test_holdout,0.912
+rf_r2_cv_promedio,0.932
+rf_r2_cv_sd,0.036

@@ -1,0 +1,17 @@
+variable,coef
+internet_users_pct,0.03879732568766441
+life_expectancy,0.03480439412791473
+wgi_govt_effectiveness,0.024490042206161914
+adult_literacy_pct,0.015599438725334055
+wgi_regulatory_quality,0.011174437740555945
+tertiary_enrollment_pct,0.010289367288422098
+fertility_rate,-0.009130754250502497
+under5_mortality,-0.008819373392832027
+secondary_enrollment_pct,0.00828118645497245
+gdp_per_capita_usd,0.007084624491439804
+educ_exp_pct_gdp,-0.005404305484723762
+health_exp_pct_gdp,0.002743687583295792
+wgi_voice_accountability,0.002135794328191191
+co2_per_capita,0.002062614000069257
+gdp_per_capita_growth,-0.0015119018780203016
+urban_pop_pct,0.0014067931094712154
