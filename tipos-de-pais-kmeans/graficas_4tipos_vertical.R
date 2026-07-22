@@ -4,7 +4,7 @@
 
 library(tidyverse)
 
-dir.create("graficas_kmeans_tiktok", showWarnings = FALSE)
+dir.create("graficas_kmeans_vertical", showWarnings = FALSE)
 
 col_accent  <- "#1f6f6f"   # teal
 col_accent2 <- "#c0392b"   # terracota
@@ -60,7 +60,7 @@ hacer_tarjeta <- function(g, archivo) {
   stats_y <- seq(0.475, 0.40, length.out = length(g$stats))
   p <- ggplot() + xlim(0, 1) + ylim(0, 1) +
     # eyebrow
-    annotate("text", x = 0.08, y = 0.955, label = "HABLEMOS CON DATOS · EPISODIO 3",
+    annotate("text", x = 0.08, y = 0.955, label = "TIPOS DE PAÍS · K-MEANS",
              hjust = 0, size = 4.2, color = col_muted, fontface = "bold") +
     # numero grande + nombre
     annotate("text", x = 0.08, y = 0.86, label = g$num, hjust = 0, size = 15,
@@ -102,8 +102,8 @@ hacer_tarjeta <- function(g, archivo) {
 }
 
 for (i in seq_along(GRUPOS)) {
-  hacer_tarjeta(GRUPOS[[i]], sprintf("graficas_kmeans_tiktok/carrusel_%d_grupo%d.png", i, i))
+  hacer_tarjeta(GRUPOS[[i]], sprintf("graficas_kmeans_vertical/tarjeta_%d_grupo%d.png", i, i))
 }
 
-cat("Listo. 4 tarjetas en graficas_kmeans_tiktok/:\n")
-print(list.files("graficas_kmeans_tiktok", pattern = "carrusel"))
+cat("Listo. 4 tarjetas en graficas_kmeans_vertical/:\n")
+print(list.files("graficas_kmeans_vertical", pattern = "tarjeta"))

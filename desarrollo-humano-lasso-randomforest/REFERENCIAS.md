@@ -15,5 +15,5 @@
 
 ## Notas de honestidad metodológica
 
-- El HDI combina ingreso (log de GNI per cápita), esperanza de vida y escolaridad — cualquier variable explicativa que toque estas dimensiones tiene un grado de circularidad, explicado en la Escena 2 del guion.
+- El HDI combina ingreso (log de GNI per cápita), esperanza de vida y escolaridad — cualquier variable explicativa que toque estas dimensiones tiene un grado de circularidad, declarada explícitamente en el resultado.
 - Los resultados de importancia de variables en Random Forest difieren levemente entre la corrida en Python (prototipo) y R (versión final) por diferencias de hiperparámetros (profundidad máxima, tamaño mínimo de nodo) entre ambas implementaciones — el orden relativo de las variables principales es consistente en ambas.

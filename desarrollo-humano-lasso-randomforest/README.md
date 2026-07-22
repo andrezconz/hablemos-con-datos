@@ -26,7 +26,7 @@ python3 fetch_wdi.py          # descarga los indicadores del Banco Mundial
 python3 build_dataset.py      # fusiona con el HDI real
 python3 analisis.py           # prototipo en Python (Lasso + Random Forest)
 LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript analisis.R           # versión final, genera las 6 gráficas
-LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript graficas_tiktok.R    # versión vertical 1080×1920
+LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript graficas_vertical.R  # versión vertical 1080×1920
 ```
 
 *(El `LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8` evita que macOS rompa los acentos en las gráficas — verificado durante la producción, no es opcional.)*
@@ -37,7 +37,6 @@ LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript graficas_tiktok.R    # versión vert
 - `desarrollo_paises_real.csv` — dataset final (193 países × 22 variables + HDI).
 - `analisis.py` / `analisis.R` — Lasso + Random Forest (prototipo y versión final).
 - `graficas/` — 6 gráficas del análisis completo.
-- `graficas_tiktok/` — 4 gráficas en formato vertical.
-- `guion/` — guion narrativo con el que se presentó este análisis (material complementario, no necesario para reproducir el resultado).
+- `graficas_vertical/` — 4 gráficas en formato vertical.
 
 Ver [REFERENCIAS.md](REFERENCIAS.md) para citas completas y notas de honestidad metodológica.

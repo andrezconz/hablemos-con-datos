@@ -1,10 +1,9 @@
 ## ------------------------------------------------------------------
-## Hablemos con Datos - Episodio 4 (cierre)
 ## "Empresas vs. estados: robustez economica"
 ## Datos reales: ingresos de las 5 empresas mas grandes del mundo por
 ## ingresos (Fortune Global 500 2025 / SEC 10-K de Apple) contra el PIB
 ## total real de 211 paises (Banco Mundial, mismo indicador NY.GDP.MKTP.CD
-## usado en el episodio 1).
+## usado en desarrollo-humano-lasso-randomforest/).
 ## ------------------------------------------------------------------
 
 library(tidyverse)

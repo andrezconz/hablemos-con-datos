@@ -1,5 +1,6 @@
 ## ------------------------------------------------------------------
-## Hablemos con Datos - version vertical (9:16) para TikTok/Reels
+## Version vertical (9:16) para redes
+## "¿Cómo medirías el desarrollo de un país?"
 ## Reusa el mismo dataset real de 193 paises. No recalcula nada nuevo,
 ## solo reformatea para formato movil.
 ## ------------------------------------------------------------------
@@ -10,10 +11,10 @@ library(ggrepel)
 library(jsonlite)
 
 if (!file.exists("desarrollo_paises_real.csv")) {
-  stop("Corre desde la carpeta hablemos_con_datos: cd hablemos_con_datos && Rscript graficas_tiktok.R")
+  stop("Corre este script desde la carpeta desarrollo-humano-lasso-randomforest/")
 }
 
-dir.create("graficas_tiktok", showWarnings = FALSE)
+dir.create("graficas_vertical", showWarnings = FALSE)
 
 df <- read_csv("desarrollo_paises_real.csv", show_col_types = FALSE)
 res <- fromJSON("resultados_ml.json")
@@ -25,10 +26,10 @@ col_muted   <- "#6b6558"
 bg          <- "#f6f2e9"     # fondo claro, tono cálido (crema)
 fg          <- "#171b24"
 
-# dimensiones verticales estandar TikTok/Reels: 1080x1920px -> a 150dpi = 7.2 x 12.8 in
+# dimensiones verticales estandar 1080x1920px -> a 150dpi = 7.2 x 12.8 in
 W <- 7.2; H <- 12.8; DPI <- 150
 
-tema_tiktok <- theme_minimal(base_size = 26) +
+tema_vertical <- theme_minimal(base_size = 26) +
   theme(
     plot.background  = element_rect(fill = bg, color = NA),
     panel.background = element_rect(fill = bg, color = NA),
@@ -45,7 +46,7 @@ tema_tiktok <- theme_minimal(base_size = 26) +
     legend.position = "none",
     plot.margin = ggplot2::margin(40, 30, 30, 30)
   )
-theme_set(tema_tiktok)
+theme_set(tema_vertical)
 
 ## ------------------------------------------------------------------
 ## 1) Scatter PIB vs HDI, vertical, pocos paises etiquetados
@@ -68,7 +69,7 @@ p1 <- ggplot(df_plot, aes(x = gdp_per_capita_usd, y = hdi)) +
     x = "PIB per cápita (log)", y = "HDI real",
     caption = str_wrap("Fuente: Banco Mundial + PNUD (Our World in Data)", width = 44)
   )
-ggsave("graficas_tiktok/v1_pib_vs_hdi.png", p1, width = W, height = H, dpi = DPI, bg = bg)
+ggsave("graficas_vertical/v1_pib_vs_hdi.png", p1, width = W, height = H, dpi = DPI, bg = bg)
 
 ## ------------------------------------------------------------------
 ## 2) Tarjeta de estadistica: 44.5%
@@ -91,12 +92,12 @@ stat_card <- function(numero, linea1, linea2, color_num, archivo) {
 stat_card("44.5%",
           "de por qué un país se\ndesarrolla más que otro",
           "lo explica el PIB per cápita,\nsolo, sin nada más",
-          col_accent2, "graficas_tiktok/v2_stat_445.png")
+          col_accent2, "graficas_vertical/v2_stat_445.png")
 
 stat_card("91.2%",
           "de precisión al predecir\nel desarrollo real",
           "con 22 variables reales y\nun modelo de Random Forest",
-          col_accent, "graficas_tiktok/v3_stat_912.png")
+          col_accent, "graficas_vertical/v3_stat_912.png")
 
 ## ------------------------------------------------------------------
 ## 3) Importancia de variables (Random Forest), vertical, top 8
@@ -126,7 +127,7 @@ p4 <- ggplot(imp_df, aes(x = reorder(variable_es, pct), y = pct)) +
     x = NULL, y = "Importancia relativa (%)",
     caption = str_wrap("193 países · analisis.R · Banco Mundial + PNUD", width = 44)
   )
-ggsave("graficas_tiktok/v4_top_variables.png", p4, width = W, height = H, dpi = DPI, bg = bg)
+ggsave("graficas_vertical/v4_top_variables.png", p4, width = W, height = H, dpi = DPI, bg = bg)
 
-cat("Listo. Graficas verticales en graficas_tiktok/:\n")
-print(list.files("graficas_tiktok"))
+cat("Listo. Graficas verticales en graficas_vertical/:\n")
+print(list.files("graficas_vertical"))

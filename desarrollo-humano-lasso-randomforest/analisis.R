@@ -1,5 +1,4 @@
 ## ------------------------------------------------------------------
-## Hablemos con Datos - Episodio 1/2
 ## "¿Cómo medirías el desarrollo de un país?"
 ## Analisis real: 193 paises, HDI real (UNDP via OWID) + 22 indicadores
 ## reales del Banco Mundial. Genera graficas + tabla de resultados.
@@ -226,7 +225,7 @@ p6 <- ggplot(comp, aes(x = reorder(variable, score), y = score, fill = metodo)) 
 ggsave("graficas/06_lasso_vs_rf.png", p6, width = 9, height = 6.5, dpi = 200, bg = bg)
 
 ## ------------------------------------------------------------------
-## Resumen numerico (para el guion)
+## Resumen numerico
 ## ------------------------------------------------------------------
 resumen <- tibble(
   metrica = c("n_paises_total","n_paises_modelo","n_variables",

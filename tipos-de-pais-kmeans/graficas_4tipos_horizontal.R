@@ -1,14 +1,14 @@
 ## ------------------------------------------------------------------
-## Hablemos con Datos - Episodio 3
-## 4 tarjetas HORIZONTALES (16:9, 1920x1080) para YouTube / el video
-## largo, una por cada tipo de pais encontrado por K-Means (k=4).
-## Mismo contenido real que graficas_4tipos_tiktok.R, solo reformateado
+## "¿Existen tipos de países?"
+## 4 tarjetas HORIZONTALES (16:9, 1920x1080)
+## una por cada tipo de pais encontrado por K-Means (k=4).
+## Mismo contenido real que graficas_4tipos_vertical.R, solo reformateado
 ## a formato horizontal.
 ## ------------------------------------------------------------------
 
 library(tidyverse)
 
-dir.create("graficas_kmeans_youtube", showWarnings = FALSE)
+dir.create("graficas_kmeans_horizontal", showWarnings = FALSE)
 
 col_accent  <- "#1f6f6f"   # teal
 col_accent2 <- "#c0392b"   # terracota
@@ -61,7 +61,7 @@ hacer_tarjeta <- function(g, archivo) {
 
   p <- ggplot() + xlim(0, 1) + ylim(0, 1) +
     # eyebrow
-    annotate("text", x = 0.045, y = 0.93, label = "HABLEMOS CON DATOS · EPISODIO 3",
+    annotate("text", x = 0.045, y = 0.93, label = "TIPOS DE PAÍS · K-MEANS",
              hjust = 0, size = 4.6, color = col_muted, fontface = "bold") +
     # linea vertical divisoria
     annotate("segment", x = 0.365, xend = 0.365, y = 0.12, yend = 0.85,
@@ -104,8 +104,8 @@ hacer_tarjeta <- function(g, archivo) {
 }
 
 for (i in seq_along(GRUPOS)) {
-  hacer_tarjeta(GRUPOS[[i]], sprintf("graficas_kmeans_youtube/yt_%d_grupo%d.png", i, i))
+  hacer_tarjeta(GRUPOS[[i]], sprintf("graficas_kmeans_horizontal/h_%d_grupo%d.png", i, i))
 }
 
-cat("Listo. 4 tarjetas horizontales (1920x1080) en graficas_kmeans_youtube/:\n")
-print(list.files("graficas_kmeans_youtube"))
+cat("Listo. 4 tarjetas horizontales (1920x1080) en graficas_kmeans_horizontal/:\n")
+print(list.files("graficas_kmeans_horizontal"))

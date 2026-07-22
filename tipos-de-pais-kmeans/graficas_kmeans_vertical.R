@@ -1,5 +1,5 @@
 ## ------------------------------------------------------------------
-## Hablemos con Datos - Episodio 3, version vertical (9:16) para TikTok/Reels
+## Version vertical (9:16) para redes - "¿Existen tipos de países?"
 ## Reusa los resultados ya calculados de analisis_kmeans.R (no recalcula nada).
 ## ------------------------------------------------------------------
 
@@ -8,11 +8,11 @@ library(scales)
 library(ggrepel)
 
 if (!file.exists("kmeans_k2_paises_asignados.csv")) {
-  stop("Corre primero: cd hablemos_con_datos && LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript analisis_kmeans.R")
+  stop("Corre primero: LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript analisis_kmeans.R")
 }
-dir.create("graficas_kmeans_tiktok", showWarnings = FALSE)
+dir.create("graficas_kmeans_vertical", showWarnings = FALSE)
 
-## Paleta (misma que graficas_tiktok.R: fondo claro) ------------------
+## Paleta (fondo claro) ------------------------------------------
 col_accent  <- "#1f6f6f"
 col_accent2 <- "#c0392b"
 col_gold    <- "#c9a24a"
@@ -24,7 +24,7 @@ CLUSTER_COLORS_K4 <- c(col_accent, col_accent2, col_gold, col_purple)
 
 W <- 7.2; H <- 12.8; DPI <- 150
 
-tema_tiktok <- theme_minimal(base_size = 26) +
+tema_vertical <- theme_minimal(base_size = 26) +
   theme(
     plot.background  = element_rect(fill = bg, color = NA),
     panel.background = element_rect(fill = bg, color = NA),
@@ -41,7 +41,7 @@ tema_tiktok <- theme_minimal(base_size = 26) +
     legend.position = "none",
     plot.margin = ggplot2::margin(40, 30, 30, 30)
   )
-theme_set(tema_tiktok)
+theme_set(tema_vertical)
 
 ## ------------------------------------------------------------------
 ## 1) PCA k=2: el mundo partido en dos
@@ -69,7 +69,7 @@ p1 <- ggplot(k2, aes(x = pc1, y = pc2, color = factor(cluster))) +
     x = "Componente 1", y = "Componente 2",
     caption = str_wrap("K-Means real · silueta = 0.27, la separación más limpia posible", width = 44)
   )
-ggsave("graficas_kmeans_tiktok/v1_pca_k2.png", p1, width = W, height = H, dpi = DPI, bg = bg)
+ggsave("graficas_kmeans_vertical/v1_pca_k2.png", p1, width = W, height = H, dpi = DPI, bg = bg)
 
 ## ------------------------------------------------------------------
 ## 2) Tarjeta de estadistica: "2"
@@ -84,7 +84,7 @@ p2 <- ggplot() +
   theme_void() +
   theme(plot.background = element_rect(fill = bg, color = NA),
         panel.background = element_rect(fill = bg, color = NA))
-ggsave("graficas_kmeans_tiktok/v2_stat_2grupos.png", p2, width = W, height = H, dpi = DPI, bg = bg)
+ggsave("graficas_kmeans_vertical/v2_stat_2grupos.png", p2, width = W, height = H, dpi = DPI, bg = bg)
 
 ## ------------------------------------------------------------------
 ## 3) La paradoja real: mismo HDI, perfil distinto (grupos 2 y 3 de k=4)
@@ -105,7 +105,7 @@ p3 <- ggplot(sub23, aes(x = grupo_nombre, y = hdi, fill = factor(cluster))) +
     x = NULL, y = "HDI real",
     caption = str_wrap("k=4 · Grupo 2: Marruecos, Perú, Filipinas · Grupo 3: Jamaica, Mauricio, Mongolia", width = 44)
   )
-ggsave("graficas_kmeans_tiktok/v3_paradoja_hdi.png", p3, width = W, height = H, dpi = DPI, bg = bg)
+ggsave("graficas_kmeans_vertical/v3_paradoja_hdi.png", p3, width = W, height = H, dpi = DPI, bg = bg)
 
-cat("Listo. Graficas verticales en graficas_kmeans_tiktok/:\n")
-print(list.files("graficas_kmeans_tiktok"))
+cat("Listo. Graficas verticales en graficas_kmeans_vertical/:\n")
+print(list.files("graficas_kmeans_vertical"))

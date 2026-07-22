@@ -1,5 +1,5 @@
 ## ------------------------------------------------------------------
-## Hablemos con Datos - Episodio 3
+## "¿Existen tipos de países?"
 ## "¿Existen tipos de países?"
 ## K-Means real sobre 193 países, SIN usar el HDI para agrupar
 ## (el HDI se usa solo despues, para interpretar los grupos que salieron).
@@ -43,7 +43,7 @@ df <- read_csv("desarrollo_paises_real.csv", show_col_types = FALSE)
 
 # variables reales para AGRUPAR paises. Deliberadamente NO incluye HDI:
 # el objetivo es ver si emergen tipos de pais a partir de sus caracteristicas,
-# no a partir del indice que ya intentamos predecir en el episodio 1.
+# no a partir del indice ya predicho en el analisis de desarrollo humano (Lasso + Random Forest).
 FEATURES <- c(
   "gdp_per_capita_usd", "life_expectancy", "secondary_enrollment_pct",
   "tertiary_enrollment_pct", "adult_literacy_pct", "gini_index",

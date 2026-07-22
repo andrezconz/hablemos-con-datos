@@ -1,15 +1,14 @@
 ## ------------------------------------------------------------------
-## Hablemos con Datos - Episodio 4 (cierre ampliado)
 ## "Cuanto duran los imperios" + "el proceso de fragmentacion"
 ##
-## IMPORTANTE (leer antes de usar): a diferencia de Archigos (episodio 4,
-## parte 1), esto NO es un dataset academico estructurado con una sola
-## fuente primaria. Son fechas de inicio/fin de consenso historiografico
-## MAYORITARIO, compiladas a mano - el inicio/fin de un imperio es una
-## decision de interpretacion historica, no un hecho administrativo like
-## la fecha de asuncion de un lider. Se declara explicitamente en el
-## guion que esta pieza tiene menor rigor evidencial que el resto del
-## episodio, y no se presenta con el mismo nivel de certeza.
+## IMPORTANTE (leer antes de usar): a diferencia de Archigos (ver
+## supervivencia-gobiernos-cox/), esto NO es un dataset academico
+## estructurado con una sola fuente primaria. Son fechas de inicio/fin
+## de consenso historiografico MAYORITARIO, compiladas a mano - el
+## inicio/fin de un imperio es una decision de interpretacion historica,
+## no un hecho administrativo como la fecha de asuncion de un lider.
+## Se declara explicitamente que esta pieza tiene menor rigor evidencial
+## que Archigos, y no se presenta con el mismo nivel de certeza.
 ## ------------------------------------------------------------------
 
 library(tidyverse)
@@ -72,7 +71,7 @@ p1 <- ggplot(imperios, aes(x = duracion, y = reorder(imperio, duracion))) +
     title = "¿Cuánto duran los imperios?",
     subtitle = str_wrap("Compilación histórica de 14 imperios — consenso historiográfico mayoritario, no un dataset académico único", width = 95),
     x = "Años de existencia (fin − inicio, por consenso mayoritario)", y = NULL,
-    caption = str_wrap("Nota: a diferencia de los datos de Archigos usados antes en este episodio, estas fechas son interpretaciones historiográficas, no hechos administrativos — distintos historiadores proponen inicios/fines alternativos para varios de estos imperios.", width = 105)
+    caption = str_wrap("Nota: a diferencia de los datos de Archigos (ver supervivencia-gobiernos-cox/), estas fechas son interpretaciones historiográficas, no hechos administrativos — distintos historiadores proponen inicios/fines alternativos para varios de estos imperios.", width = 105)
   )
 ggsave("graficas/01_duracion_imperios.png", p1, width = 9.5, height = 7, dpi = 200, bg = bg)
 

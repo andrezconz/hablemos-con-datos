@@ -1,5 +1,4 @@
 ## ------------------------------------------------------------------
-## Hablemos con Datos - Episodio 4 (propuesta)
 ## "¿Cuánto dura un gobierno en el poder?"
 ## Analisis de supervivencia REAL sobre Archigos v4.1 (Goemans, Gleditsch,
 ## Chiozza) - 3,409 episodios de liderazgo, 188 paises, 1875-2015.

@@ -17,21 +17,20 @@ Mismo dataset de `desarrollo_paises_real.csv` (incluido también en esta carpeta
 ## Reproducir
 
 ```bash
-LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript analisis_kmeans.R          # K-Means k=2 y k=4, PCA, perfiles
-LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript graficas_kmeans_tiktok.R   # 3 gráficas verticales (hallazgo k=2)
-LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript graficas_4tipos_tiktok.R   # carrusel de 4 tarjetas verticales (k=4)
-LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript graficas_4tipos_youtube.R  # mismas 4 tarjetas, horizontal 16:9
+LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript analisis_kmeans.R            # K-Means k=2 y k=4, PCA, perfiles
+LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript graficas_kmeans_vertical.R   # 3 gráficas verticales (hallazgo k=2)
+LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript graficas_4tipos_vertical.R   # 4 tarjetas verticales (k=4)
+LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript graficas_4tipos_horizontal.R # mismas 4 tarjetas, horizontal 16:9
 ```
 
 Corre siempre `analisis_kmeans.R` primero — genera los CSV que usan los otros tres scripts.
 
 ## Contenido de esta carpeta
 
-- `analisis_kmeans.R`, `graficas_kmeans_tiktok.R`, `graficas_4tipos_tiktok.R`, `graficas_4tipos_youtube.R` — scripts de clustering y de generación de gráficas por formato.
+- `analisis_kmeans.R`, `graficas_kmeans_vertical.R`, `graficas_4tipos_vertical.R`, `graficas_4tipos_horizontal.R` — scripts de clustering y de generación de gráficas por formato.
 - `kmeans_*.csv` — resultados de la selección de k, ejemplos por grupo y la asignación completa de los 193 países (k=2 y k=4).
 - `graficas_kmeans/` — 8 gráficas del análisis completo (codo, silueta, PCA, perfil, HDI por grupo — para k=2 y k=4).
-- `graficas_kmeans_tiktok/`, `graficas_kmeans_youtube/` — versiones vertical y horizontal para redes.
+- `graficas_kmeans_vertical/`, `graficas_kmeans_horizontal/` — versiones vertical y horizontal de las mismas gráficas.
 - `artifact/cuatro_tipos_de_pais.html` — página independiente con los 4 perfiles y la lista completa de los 193 países.
-- `guion/` — guion narrativo con el que se presentó este análisis (material complementario).
 
 Ver [REFERENCIAS.md](REFERENCIAS.md).

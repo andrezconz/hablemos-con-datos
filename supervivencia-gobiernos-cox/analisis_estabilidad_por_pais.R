@@ -1,5 +1,4 @@
 ## ------------------------------------------------------------------
-## Hablemos con Datos - Episodio 4 (complemento)
 ## "¿Qué países tienen los gobiernos más estables?"
 ## Mismo dataset real (Archigos v4.1), agregado por país en vez de
 ## por líder. Estabilidad = mediana real de años en el poder por

@@ -35,9 +35,9 @@ LANG=en_US.UTF-8 LC_ALL=en_US.UTF-8 Rscript analisis_kmeans.R
 
 Cada carpeta trae su propio README con el orden exacto en que correr los scripts cuando hay más de uno.
 
-## Sobre las carpetas `guion/`
+## Criterios para nuevo contenido
 
-Algunas carpetas incluyen, además del análisis, el guion narrativo con el que se presentó el hallazgo en video — se dejan como documentación complementaria de cómo se comunicó cada resultado, no como el organizador principal del repositorio. Lo central de cada carpeta es el análisis: script, datos, gráficas y referencias.
+Antes de agregar un nuevo análisis a este repositorio, ver [CRITERIOS_DE_CONTENIDO.md](CRITERIOS_DE_CONTENIDO.md).
 
 ## Licencia
 

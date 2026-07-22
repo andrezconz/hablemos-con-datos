@@ -32,7 +32,6 @@ Los datos de imperios y fragmentación (compilación histórica, distinto rigor 
 - `lideres_supervivencia_real.csv`, `cox_modelo_real.csv`, `cox_zph_check.csv` — resultados del modelo de Cox y su chequeo de supuestos.
 - `estabilidad_por_pais_historica.csv`, `estabilidad_por_pais_moderna.csv` — ranking real por país.
 - `graficas/` — 9 gráficas (curvas KM, forest plot de Cox, rankings por país).
-- `guion/guion_episodio_4.md` — guion narrativo con el que se presentó este análisis (material complementario).
 
 ## Nota de rigor evidencial
 
