@@ -14,6 +14,7 @@ Todo resultado presentado como real es reproducible desde este repositorio con d
 | [`tipos-de-pais-kmeans/`](tipos-de-pais-kmeans/) | K-Means (validado con silueta), PCA | Los mismos 193 países, 21 variables | Completo |
 | [`supervivencia-gobiernos-cox/`](supervivencia-gobiernos-cox/) | Kaplan-Meier, regresión de Cox | Archigos v4.1 — 3.402 episodios de liderazgo, 188 países, 1875–2015 | Completo |
 | [`imperios-y-empresas-vs-estados/`](imperios-y-empresas-vs-estados/) | Comparación de rankings reales (PIB vs. ingresos corporativos) | Banco Mundial (PIB) + Fortune Global 500 / SEC 10-K | Análisis y datos completos; redacción narrativa en curso |
+| [`titanic-arbol-decision/`](titanic-arbol-decision/) | Árbol de decisión (`rpart`) | 1.309 pasajeros reales del Titanic (`titanic3`, Vanderbilt Biostat) | Completo |
 
 Cada carpeta es autocontenida: trae el script que genera el resultado desde cero, los datos de entrada y salida en CSV/JSON, las gráficas generadas, y un `REFERENCIAS.md` con la fuente exacta de cada dato (enlace, licencia, fecha de descarga).
 
