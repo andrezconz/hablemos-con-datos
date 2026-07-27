@@ -15,6 +15,8 @@ Todo resultado presentado como real es reproducible desde este repositorio con d
 | [`supervivencia-gobiernos-cox/`](supervivencia-gobiernos-cox/) | Kaplan-Meier, regresión de Cox | Archigos v4.1 — 3.402 episodios de liderazgo, 188 países, 1875–2015 | Completo |
 | [`imperios-y-empresas-vs-estados/`](imperios-y-empresas-vs-estados/) | Comparación de rankings reales (PIB vs. ingresos corporativos) | Banco Mundial (PIB) + Fortune Global 500 / SEC 10-K | Análisis y datos completos; redacción narrativa en curso |
 | [`titanic-arbol-decision/`](titanic-arbol-decision/) | Árbol de decisión (`rpart`) | 1.309 pasajeros reales del Titanic (`titanic3`, Vanderbilt Biostat) | Completo |
+| [`fraude-random-forest/`](fraude-random-forest/) | Random Forest (`randomForest`), balanceo de clases, ajuste de umbral | 284.807 transacciones reales con tarjeta de crédito (Worldline / ULB Machine Learning Group) | Completo |
+| [`digitos-red-neuronal/`](digitos-red-neuronal/) | Red neuronal (`nnet`) | 70.000 dígitos reales escritos a mano (MNIST, NIST / Yann LeCun) | Completo |
 
 Cada carpeta es autocontenida: trae el script que genera el resultado desde cero, los datos de entrada y salida en CSV/JSON, las gráficas generadas, y un `REFERENCIAS.md` con la fuente exacta de cada dato (enlace, licencia, fecha de descarga).
 
@@ -23,8 +25,9 @@ Cada carpeta es autocontenida: trae el script que genera el resultado desde cero
 Los scripts son R (algunos con un prototipo previo en Python). Instala las dependencias una vez:
 
 ```r
-install.packages(c("tidyverse", "glmnet", "randomForest", "corrplot", "scales",
-                    "ggrepel", "cluster", "haven", "survival", "broom", "countrycode"))
+install.packages(c("tidyverse", "glmnet", "randomForest", "rpart", "rpart.plot", "nnet",
+                    "corrplot", "scales", "ggrepel", "cluster", "haven", "survival",
+                    "broom", "countrycode"))
 ```
 
 Corre cada script **desde la carpeta correspondiente** (usan rutas relativas a los datos y gráficas de esa misma carpeta), con encoding UTF-8 explícito para evitar que macOS rompa los acentos en las gráficas:

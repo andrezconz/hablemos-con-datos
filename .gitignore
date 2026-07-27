@@ -9,3 +9,12 @@ Rplots.pdf
 
 # temporales
 *.tmp
+run.log
+*.log
+
+# datasets grandes descargados automaticamente por los scripts
+# (github bloquea archivos >100MB sin Git LFS; se regeneran solos)
+fraude-random-forest/creditcard.csv
+fraude-random-forest/creditcard_raw.arff
+digitos-red-neuronal/mnist.csv
+digitos-red-neuronal/mnist_raw.arff
