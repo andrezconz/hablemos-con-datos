@@ -31,6 +31,6 @@ El dataset original (~122MB) no se versiona en este repositorio (GitHub bloquea 
 - `analisis_red_neuronal.R` — script completo: descarga, muestra, entrenamiento, evaluación, gráficas.
 - `modelo_nnet.rds` — modelo entrenado guardado.
 - `resumen_modelo.csv`, `matriz_confusion.csv`, `confusiones_top.csv`, `comparacion_decay.csv` — resultados numéricos reales.
-- `graficas/` — 5 gráficas: dígitos reales de muestra, matriz de confusión, confusiones más frecuentes, errores reales del modelo, efecto real de la regularización.
+- `graficas/` — 6 gráficas: arquitectura de la red (diagrama), dígitos reales de muestra, matriz de confusión, confusiones más frecuentes, errores reales del modelo, efecto real de la regularización.
 
 Ver [REFERENCIAS.md](REFERENCIAS.md) para citas completas y notas de honestidad metodológica.

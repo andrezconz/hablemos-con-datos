@@ -58,6 +58,51 @@ cat(sprintf("Imagenes reales totales: %d\n", nrow(raw)))
 cat(sprintf("Variables por imagen (pixeles reales): %d\n", ncol(raw) - 1))
 
 ## ------------------------------------------------------------------
+## 1.5) Grafica: arquitectura de la red (diagrama conceptual, no
+##      depende del entrenamiento) - 784 entradas, 40 ocultas, 10
+##      salidas reales; se muestra una fraccion de nodos para que
+##      el diagrama sea legible, declarado explicitamente
+## ------------------------------------------------------------------
+n_input_mostrados  <- 9
+n_hidden_mostrados <- 11
+n_output <- 10
+
+input_y  <- seq(1, 9, length.out = n_input_mostrados)
+hidden_y <- seq(0.5, 9.5, length.out = n_hidden_mostrados)
+output_y <- seq(0.5, 9.5, length.out = n_output)
+
+nodos_arq <- bind_rows(
+  tibble(x = 1, y = input_y,  capa = "Entrada"),
+  tibble(x = 2, y = hidden_y, capa = "Oculta"),
+  tibble(x = 3, y = output_y, capa = "Salida", etiqueta = as.character(0:9))
+)
+edges_arq <- bind_rows(
+  expand_grid(y1 = input_y, y2 = hidden_y) %>% mutate(x1 = 1, x2 = 2),
+  expand_grid(y1 = hidden_y, y2 = output_y) %>% mutate(x1 = 2, x2 = 3)
+)
+
+p_arq <- ggplot() +
+  geom_segment(data = edges_arq, aes(x = x1, y = y1, xend = x2, yend = y2),
+               color = col_muted, alpha = 0.12, linewidth = 0.3) +
+  geom_point(data = nodos_arq %>% filter(capa == "Entrada"), aes(x = x, y = y), size = 6, color = col_accent) +
+  geom_point(data = nodos_arq %>% filter(capa == "Oculta"), aes(x = x, y = y), size = 6, color = col_gold) +
+  geom_point(data = nodos_arq %>% filter(capa == "Salida"), aes(x = x, y = y), size = 7, color = col_accent2) +
+  geom_text(data = nodos_arq %>% filter(capa == "Salida"), aes(x = x, y = y, label = etiqueta),
+            color = bg, size = 3.4, fontface = "bold") +
+  annotate("text", x = 1, y = -0.7, label = "784 píxeles reales\n(entrada)", size = 4.3, color = fg, fontface = "bold", lineheight = 1.05) +
+  annotate("text", x = 2, y = -0.7, label = "40 neuronas\n(capa oculta)", size = 4.3, color = fg, fontface = "bold", lineheight = 1.05) +
+  annotate("text", x = 3, y = -0.7, label = "10 salidas\n(un dígito)", size = 4.3, color = fg, fontface = "bold", lineheight = 1.05) +
+  scale_x_continuous(limits = c(0.4, 3.6)) +
+  scale_y_continuous(limits = c(-1.3, 9.8)) +
+  theme(axis.text = element_blank(), axis.title = element_blank(), panel.grid = element_blank()) +
+  labs(
+    title = "¿Qué es una red neuronal, por dentro?",
+    subtitle = "784 entradas → 40 neuronas ocultas → 10 salidas · ~31.810 conexiones reales entre capas",
+    caption = str_wrap("Diagrama simplificado para que sea legible: se muestra una fracción de los nodos reales (la red real tiene 784 entradas y 40 neuronas ocultas, todas interconectadas). La capa de salida sí tiene los 10 nodos reales.", width = 100)
+  )
+ggsave("graficas/arquitectura_red_neuronal.png", p_arq, width = 9, height = 7.5, dpi = 200, bg = bg)
+
+## ------------------------------------------------------------------
 ## 2) Grafica 0: como se ven los datos reales (16 digitos reales)
 ## ------------------------------------------------------------------
 set.seed(11)
@@ -255,5 +300,5 @@ write_csv(resumen, "resumen_modelo.csv")
 print(resumen)
 
 cat("\n--- LISTO ---\n")
-cat("Graficas en graficas/: 00 digitos reales, 01 matriz de confusion, 02 confusiones frecuentes, 03 errores reales, 04 efecto regularizacion\n")
+cat("Graficas en graficas/: arquitectura de la red, 00 digitos reales, 01 matriz de confusion, 02 confusiones frecuentes, 03 errores reales, 04 efecto regularizacion\n")
 cat("Tablas: resumen_modelo.csv, matriz_confusion.csv, confusiones_top.csv, comparacion_decay.csv\n")
