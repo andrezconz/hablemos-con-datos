@@ -1,0 +1,4 @@
+decay,exactitud_train,exactitud_test
+0,1,0.915
+0.01,1,0.948
+0.1,1,0.948

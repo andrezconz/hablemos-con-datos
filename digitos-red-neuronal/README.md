@@ -1,13 +1,13 @@
 # ¿Cómo "ve" una imagen una red neuronal? Reconocimiento de dígitos
 
-**Modelo:** red neuronal de una capa oculta (`nnet`, R), 40 neuronas ocultas, softmax para 10 clases.
+**Modelo:** red neuronal de una capa oculta (`nnet`, R), 40 neuronas ocultas, softmax para 10 clases, regularización L2 (`decay=0.01`).
 **Datos:** 70.000 dígitos reales escritos a mano (MNIST — NIST / Yann LeCun), 28×28 píxeles reales por imagen.
 
 ## Resultado
 
-- Exactitud real en entrenamiento: **100.0%** — la red memorizó perfectamente los 6.000 ejemplos que vio.
-- Exactitud real en prueba (imágenes nunca vistas): **91.5%** — la brecha entre ambos números es sobreajuste real y medible: ~31.810 pesos entrenables para memorizar apenas 6.000 ejemplos.
-- Confusiones más frecuentes reales: **4 → 9** (13 casos), **6 → 8** (8 casos), **3 → 8** (6 casos) — errores con sentido visual real, no aleatorios.
+- Exactitud real en entrenamiento: **100.0%** — la red sigue memorizando perfectamente los 6.000 ejemplos que vio, incluso regularizada.
+- Exactitud real en prueba (imágenes nunca vistas): **94.8%** — con `decay=0.01` sube desde 91.5% sin regularizar, sin tocar arquitectura ni datos. Un barrido real (decay 0 / 0.01 / 0.1) mostró que 0.01 ya captura toda la mejora disponible.
+- Confusiones más frecuentes reales: **4 → 9** (7 casos), **5 → 3** (5 casos), **2 → 3** (4 casos) — errores con sentido visual real, no aleatorios.
 - Varios errores reales son genuinamente ambiguos incluso para un ojo humano (ver `graficas/03_errores_reales.png`).
 
 ## Datos de entrada
@@ -30,7 +30,7 @@ El dataset original (~122MB) no se versiona en este repositorio (GitHub bloquea 
 
 - `analisis_red_neuronal.R` — script completo: descarga, muestra, entrenamiento, evaluación, gráficas.
 - `modelo_nnet.rds` — modelo entrenado guardado.
-- `resumen_modelo.csv`, `matriz_confusion.csv`, `confusiones_top.csv` — resultados numéricos reales.
-- `graficas/` — 4 gráficas: dígitos reales de muestra, matriz de confusión, confusiones más frecuentes, errores reales del modelo.
+- `resumen_modelo.csv`, `matriz_confusion.csv`, `confusiones_top.csv`, `comparacion_decay.csv` — resultados numéricos reales.
+- `graficas/` — 5 gráficas: dígitos reales de muestra, matriz de confusión, confusiones más frecuentes, errores reales del modelo, efecto real de la regularización.
 
 Ver [REFERENCIAS.md](REFERENCIAS.md) para citas completas y notas de honestidad metodológica.

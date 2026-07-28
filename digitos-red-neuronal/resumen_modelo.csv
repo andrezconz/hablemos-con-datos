@@ -3,5 +3,6 @@ imagenes_totales_reales,70000
 imagenes_entrenamiento,6000
 imagenes_prueba,1500
 exactitud_entrenamiento,1
-exactitud_prueba,0.9153333333333333
+exactitud_prueba,0.948
 neuronas_capa_oculta,40
+decay,0.01
