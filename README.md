@@ -17,7 +17,7 @@ Todo resultado presentado como real es reproducible desde este repositorio con d
 | [`titanic-arbol-decision/`](titanic-arbol-decision/) | Árbol de decisión (`rpart`) | 1.309 pasajeros reales del Titanic (`titanic3`, Vanderbilt Biostat) | Completo |
 | [`fraude-random-forest/`](fraude-random-forest/) | Random Forest (`randomForest`), balanceo de clases, ajuste de umbral | 284.807 transacciones reales con tarjeta de crédito (Worldline / ULB Machine Learning Group) | Completo |
 | [`digitos-red-neuronal/`](digitos-red-neuronal/) | Red neuronal (`nnet`) | 70.000 dígitos reales escritos a mano (MNIST, NIST / Yann LeCun) | Completo |
-| [`el-nino-series-tiempo/`](el-nino-series-tiempo/) | Series de tiempo, ARIMA (`forecast`, R y `statsmodels`, Python) | 917 meses reales del índice ONI, 1950-2026 (NOAA) | Completo |
+| [`trafico-aereo-series-tiempo/`](trafico-aereo-series-tiempo/) | Series de tiempo, ARIMA estacional (`forecast`, R y `statsmodels`, Python) | 2.766 días reales de tráfico aéreo, 2019-2026 (TSA) | Completo |
 
 Cada carpeta es autocontenida: trae el script que genera el resultado desde cero, los datos de entrada y salida en CSV/JSON, las gráficas generadas, y un `REFERENCIAS.md` con la fuente exacta de cada dato (enlace, licencia, fecha de descarga).
 

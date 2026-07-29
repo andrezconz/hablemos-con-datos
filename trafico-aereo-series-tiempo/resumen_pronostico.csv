@@ -1,0 +1,3 @@
+modelo,rmse
+ARIMA estacional (auto),495765.59436465765
+Ingenuo estacional (semana anterior),636062.8435266333
