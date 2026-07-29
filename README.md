@@ -17,17 +17,24 @@ Todo resultado presentado como real es reproducible desde este repositorio con d
 | [`titanic-arbol-decision/`](titanic-arbol-decision/) | Árbol de decisión (`rpart`) | 1.309 pasajeros reales del Titanic (`titanic3`, Vanderbilt Biostat) | Completo |
 | [`fraude-random-forest/`](fraude-random-forest/) | Random Forest (`randomForest`), balanceo de clases, ajuste de umbral | 284.807 transacciones reales con tarjeta de crédito (Worldline / ULB Machine Learning Group) | Completo |
 | [`digitos-red-neuronal/`](digitos-red-neuronal/) | Red neuronal (`nnet`) | 70.000 dígitos reales escritos a mano (MNIST, NIST / Yann LeCun) | Completo |
+| [`el-nino-series-tiempo/`](el-nino-series-tiempo/) | Series de tiempo, ARIMA (`forecast`, R y `statsmodels`, Python) | 917 meses reales del índice ONI, 1950-2026 (NOAA) | Completo |
 
 Cada carpeta es autocontenida: trae el script que genera el resultado desde cero, los datos de entrada y salida en CSV/JSON, las gráficas generadas, y un `REFERENCIAS.md` con la fuente exacta de cada dato (enlace, licencia, fecha de descarga).
 
 ## Cómo reproducir cualquier análisis
 
-Los scripts son R (algunos con un prototipo previo en Python). Instala las dependencias una vez:
+Los scripts son R (algunos con un prototipo o réplica en Python). Instala las dependencias de R una vez:
 
 ```r
 install.packages(c("tidyverse", "glmnet", "randomForest", "rpart", "rpart.plot", "nnet",
-                    "corrplot", "scales", "ggrepel", "cluster", "haven", "survival",
-                    "broom", "countrycode"))
+                    "forecast", "corrplot", "scales", "ggrepel", "cluster", "haven",
+                    "survival", "broom", "countrycode"))
+```
+
+Para las carpetas que incluyen un notebook de Jupyter como réplica en Python:
+
+```bash
+pip install pandas numpy matplotlib statsmodels jupyter nbclient
 ```
 
 Corre cada script **desde la carpeta correspondiente** (usan rutas relativas a los datos y gráficas de esa misma carpeta), con encoding UTF-8 explícito para evitar que macOS rompa los acentos en las gráficas:
