@@ -1,0 +1,6 @@
+metrica,valor
+k fijo (paso 2),5
+k elegido por CV,3
+precision media CV (k_cv),0.9666666666666667
+precision holdout final (k_cv),0.9
+sd precision entre 30 splits (k fijo),0.025496349875235247
