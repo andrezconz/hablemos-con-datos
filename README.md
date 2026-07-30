@@ -18,6 +18,7 @@ Todo resultado presentado como real es reproducible desde este repositorio con d
 | [`fraude-random-forest/`](fraude-random-forest/) | Random Forest (`randomForest`), balanceo de clases, ajuste de umbral | 284.807 transacciones reales con tarjeta de crédito (Worldline / ULB Machine Learning Group) | Completo |
 | [`digitos-red-neuronal/`](digitos-red-neuronal/) | Red neuronal (`nnet`) | 70.000 dígitos reales escritos a mano (MNIST, NIST / Yann LeCun) | Completo |
 | [`trafico-aereo-series-tiempo/`](trafico-aereo-series-tiempo/) | Series de tiempo, ARIMA estacional (`forecast`, R y `statsmodels`, Python) | 2.766 días reales de tráfico aéreo, 2019-2026 (TSA) | Completo |
+| [`minas-vs-rocas-svm/`](minas-vs-rocas-svm/) | Support Vector Machine, kernel lineal y radial/RBF (`e1071`) | 208 señales reales de sonar, 60 bandas de frecuencia (UCI, Gorman & Sejnowski) | Completo |
 
 Cada carpeta es autocontenida: trae el script que genera el resultado desde cero, los datos de entrada y salida en CSV/JSON, las gráficas generadas, y un `REFERENCIAS.md` con la fuente exacta de cada dato (enlace, licencia, fecha de descarga).
 
@@ -28,7 +29,7 @@ Los scripts son R (algunos con un prototipo o réplica en Python). Instala las d
 ```r
 install.packages(c("tidyverse", "glmnet", "randomForest", "rpart", "rpart.plot", "nnet",
                     "forecast", "corrplot", "scales", "ggrepel", "cluster", "haven",
-                    "survival", "broom", "countrycode"))
+                    "survival", "broom", "countrycode", "e1071"))
 ```
 
 Para las carpetas que incluyen un notebook de Jupyter como réplica en Python:

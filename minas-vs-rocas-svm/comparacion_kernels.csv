@@ -1,0 +1,3 @@
+kernel,costo,gamma,vectores_soporte,precision_test
+Lineal,0.25,NA,66,0.7884615384615384
+Radial (RBF),2,0.03125,134,0.8269230769230769
