@@ -1,0 +1,11 @@
+metrica,valor
+fotos_entrenamiento,272
+fotos_validacion,48
+fotos_holdout,80
+personas_holdout,8
+dim_latente,32
+epocas,300
+perdida_final_entrenamiento,2577.5322
+perdida_final_validacion,2620.2798
+mse_reconstruccion_entrenamiento,0.001152
+mse_reconstruccion_holdout,0.013272

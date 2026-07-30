@@ -20,6 +20,7 @@ Todo resultado presentado como real es reproducible desde este repositorio con d
 | [`trafico-aereo-series-tiempo/`](trafico-aereo-series-tiempo/) | Series de tiempo, ARIMA estacional (`forecast`, R y `statsmodels`, Python) | 2.766 días reales de tráfico aéreo, 2019-2026 (TSA) | Completo |
 | [`minas-vs-rocas-svm/`](minas-vs-rocas-svm/) | Support Vector Machine, kernel lineal y radial/RBF (`e1071`) | 208 señales reales de sonar, 60 bandas de frecuencia (UCI, Gorman & Sejnowski) | Completo |
 | [`validacion-cruzada-knn/`](validacion-cruzada-knn/) | K-Nearest Neighbors (`class`), validación cruzada de 10 folds hecha a mano | 150 flores reales (`iris`, Anderson 1936 / Fisher 1936) | Completo |
+| [`rostros-nuevos-vae/`](rostros-nuevos-vae/) | Autoencoder Variacional (VAE), Keras/TensorFlow (Python) | 400 fotos reales de 40 personas (Olivetti Faces, AT&T Laboratories Cambridge) | Completo |
 
 Cada carpeta es autocontenida: trae el script que genera el resultado desde cero, los datos de entrada y salida en CSV/JSON, las gráficas generadas, y un `REFERENCIAS.md` con la fuente exacta de cada dato (enlace, licencia, fecha de descarga).
 
@@ -38,6 +39,8 @@ Para las carpetas que incluyen un notebook de Jupyter como réplica en Python:
 ```bash
 pip install pandas numpy matplotlib statsmodels jupyter nbclient
 ```
+
+`rostros-nuevos-vae/` es la única carpeta Python-primero del repositorio (no tiene script en R): requiere `pip install tensorflow scikit-learn matplotlib numpy`. El motivo se explica en su propio README.
 
 Corre cada script **desde la carpeta correspondiente** (usan rutas relativas a los datos y gráficas de esa misma carpeta), con encoding UTF-8 explícito para evitar que macOS rompa los acentos en las gráficas:
 
