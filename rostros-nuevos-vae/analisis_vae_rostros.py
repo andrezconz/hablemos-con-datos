@@ -4,11 +4,13 @@ Datos reales: Olivetti Faces (AT&T Laboratories Cambridge, 1992-1994),
 400 fotos reales de 40 personas reales, 64x64 escala de grises.
 """
 
+import io
 import os
 import numpy as np
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
+from PIL import Image
 from sklearn.datasets import fetch_olivetti_faces
 from sklearn.model_selection import train_test_split
 import tensorflow as tf
@@ -16,6 +18,7 @@ from tensorflow import keras
 from tensorflow.keras import layers
 
 os.makedirs("graficas", exist_ok=True)
+os.makedirs("graficas/overlays", exist_ok=True)
 np.random.seed(42)
 tf.random.set_seed(42)
 
@@ -28,6 +31,27 @@ plt.rcParams.update({
     "axes.edgecolor": FG, "text.color": FG, "axes.labelcolor": FG,
     "xtick.color": FG, "ytick.color": FG, "font.size": 11,
 })
+
+# Overlays para edicion de video: mismas figuras, SIN titulo/subtitulo/caption
+# horneados en la imagen (para que no compitan con texto agregado en edicion),
+# recortadas en lienzo horizontal 16:9 fijo (1920x1080) con el mismo fondo
+# crema del canal, contenido centrado.
+CANVAS_W, CANVAS_H = 1920, 1080
+BG_RGB = (246, 242, 233)  # equivalente RGB de BG = "#f6f2e9"
+
+def guardar_overlay_horizontal(fig, ruta_salida, dpi=200):
+    buf = io.BytesIO()
+    fig.savefig(buf, format="png", dpi=dpi, bbox_inches="tight", facecolor=BG)
+    buf.seek(0)
+    img = Image.open(buf).convert("RGB")
+    escala = min(CANVAS_W / img.width, CANVAS_H / img.height)
+    nuevo_w, nuevo_h = int(img.width * escala), int(img.height * escala)
+    img_reescalada = img.resize((nuevo_w, nuevo_h), Image.LANCZOS)
+    lienzo = Image.new("RGB", (CANVAS_W, CANVAS_H), BG_RGB)
+    x = (CANVAS_W - nuevo_w) // 2
+    y = (CANVAS_H - nuevo_h) // 2
+    lienzo.paste(img_reescalada, (x, y))
+    lienzo.save(ruta_salida)
 
 ## ------------------------------------------------------------------
 ## 1) Cargar datos reales: 400 fotos reales, 40 personas reales
@@ -195,6 +219,20 @@ fig.tight_layout()
 fig.savefig("graficas/01_curvas_entrenamiento.png", dpi=200, bbox_inches="tight")
 plt.close(fig)
 
+# --- Version overlay: mismas curvas, sin titulo/subtitulo horneado ---
+fig, axes = plt.subplots(1, 2, figsize=(11, 4.5))
+axes[0].plot(historia.history["perdida_reconstruccion"], color=ACCENT, linewidth=2.2, label="Entrenamiento")
+axes[0].plot(historia.history["val_perdida_reconstruccion"], color=ACCENT2, linewidth=2.2, label="Validacion")
+axes[0].set_xlabel("Epoca"); axes[0].set_ylabel("Perdida de reconstruccion")
+axes[0].legend(frameon=False)
+axes[1].plot(historia.history["perdida_kl"], color=ACCENT, linewidth=2.2, label="Entrenamiento")
+axes[1].plot(historia.history["val_perdida_kl"], color=ACCENT2, linewidth=2.2, label="Validacion")
+axes[1].set_xlabel("Epoca"); axes[1].set_ylabel("Divergencia KL")
+axes[1].legend(frameon=False)
+fig.tight_layout()
+guardar_overlay_horizontal(fig, "graficas/overlays/01_curvas_entrenamiento_horizontal.png")
+plt.close(fig)
+
 ## ------------------------------------------------------------------
 ## 6) Grafica principal: reconstruccion real de caras del holdout
 ##    (personas que el modelo nunca vio durante el entrenamiento)
@@ -215,6 +253,20 @@ fig.tight_layout(rect=[0, 0.03, 1, 0.95])
 fig.savefig("graficas/02_reconstruccion_holdout.png", dpi=200, bbox_inches="tight")
 plt.close(fig)
 
+# --- Version overlay: mismo grid, sin titulo/subtitulo/caption horneado ---
+# se conservan solo las etiquetas de fila (Real / VAE), minimas y estructurales.
+fig, axes = plt.subplots(2, n_mostrar, figsize=(2 * n_mostrar, 4.4))
+for i in range(n_mostrar):
+    axes[0, i].imshow(x_holdout[i], cmap="gray", vmin=0, vmax=1)
+    axes[0, i].axis("off")
+    axes[1, i].imshow(recon_holdout[i].reshape(64, 64), cmap="gray", vmin=0, vmax=1)
+    axes[1, i].axis("off")
+axes[0, 0].set_title("Real", loc="left", fontsize=11, color=FG)
+axes[1, 0].set_title("VAE", loc="left", fontsize=11, color=FG)
+fig.tight_layout()
+guardar_overlay_horizontal(fig, "graficas/overlays/02_reconstruccion_holdout_horizontal.png")
+plt.close(fig)
+
 ## ------------------------------------------------------------------
 ## 7) Grafica: caras generadas real: muestrear el espacio latente
 ##    con ruido puro (N(0,1)) y decodificar -- caras que NUNCA existieron
@@ -232,6 +284,15 @@ fig.text(0.01, 0.01, "Generadas muestreando ruido normal en el espacio latente d
          fontsize=8, color="#6b6558")
 fig.tight_layout(rect=[0, 0.03, 1, 0.94])
 fig.savefig("graficas/03_caras_generadas.png", dpi=200, bbox_inches="tight")
+plt.close(fig)
+
+# --- Version overlay: puro grid de caras generadas, sin texto horneado ---
+fig, axes = plt.subplots(2, 8, figsize=(16, 4.4))
+for i, ax in enumerate(axes.flat):
+    ax.imshow(caras_generadas[i].reshape(64, 64), cmap="gray", vmin=0, vmax=1)
+    ax.axis("off")
+fig.tight_layout()
+guardar_overlay_horizontal(fig, "graficas/overlays/03_caras_generadas_horizontal.png")
 plt.close(fig)
 
 ## ------------------------------------------------------------------
@@ -254,7 +315,17 @@ fig.tight_layout(rect=[0, 0, 1, 0.88])
 fig.savefig("graficas/04_interpolacion_latente.png", dpi=200, bbox_inches="tight")
 plt.close(fig)
 
+# --- Version overlay: pura tira de interpolacion, sin titulo horneado ---
+fig, axes = plt.subplots(1, n_pasos, figsize=(2 * n_pasos, 2.4))
+for i, ax in enumerate(axes):
+    ax.imshow(interp_decodificada[i].reshape(64, 64), cmap="gray", vmin=0, vmax=1)
+    ax.axis("off")
+fig.tight_layout()
+guardar_overlay_horizontal(fig, "graficas/overlays/04_interpolacion_latente_horizontal.png")
+plt.close(fig)
+
 print("\n--- LISTO ---")
 print("Grafica principal: graficas/03_caras_generadas.png")
 print("Graficas de apoyo: graficas/01, 02, 04")
+print("Overlays horizontales (16:9, sin texto horneado): graficas/overlays/")
 print("Tabla: resumen_vae.csv")

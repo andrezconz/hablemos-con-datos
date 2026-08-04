@@ -5,7 +5,7 @@ fotos_holdout,80
 personas_holdout,8
 dim_latente,32
 epocas,300
-perdida_final_entrenamiento,2577.5322
-perdida_final_validacion,2620.2798
-mse_reconstruccion_entrenamiento,0.001152
-mse_reconstruccion_holdout,0.013272
+perdida_final_entrenamiento,2579.1721
+perdida_final_validacion,2622.7288
+mse_reconstruccion_entrenamiento,0.001376
+mse_reconstruccion_holdout,0.012862

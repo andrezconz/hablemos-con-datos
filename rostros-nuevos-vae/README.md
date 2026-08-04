@@ -9,7 +9,7 @@ A diferencia del resto del repositorio (R primero, Python como réplica), este a
 
 ## Resultado
 
-- El error real de reconstrucción (MSE) en el conjunto de entrenamiento fue **0.0012**, frente a **0.0133** en un holdout de **8 personas completas que el modelo nunca vio entrenando** — una brecha real de sobreajuste, esperable con solo 272 fotos de entrenamiento para reconstruir imágenes de 4.096 píxeles.
+- El error real de reconstrucción (MSE) en el conjunto de entrenamiento fue **0.0014**, frente a **0.0129** en un holdout de **8 personas completas que el modelo nunca vio entrenando** — 9.3 veces más alto, una brecha real de sobreajuste, esperable con solo 272 fotos de entrenamiento para reconstruir imágenes de 4.096 píxeles.
 - Muestreando ruido puro (N(0,1)) en el espacio latente y decodificándolo, el modelo genera caras nuevas, reconocibles como rostros humanos, que no corresponden a ninguna foto real del dataset — borrosas, como es típico en un VAE, pero con rasgos coherentes (ojos, nariz, boca, a veces lentes).
 - La interpolación real entre los códigos latentes de dos personas reales del holdout produce una transición suave y continua de un rostro a otro — evidencia de que el espacio latente aprendido es continuo, no una simple memorización de 320 puntos aislados.
 - Al reconstruir personas nunca vistas, el VAE captura pose y orientación general, pero tiende a "promediar" rasgos distintivos (por ejemplo, dientes visibles en una sonrisa se vuelven un borrón) — la limitación real y esperada de comprimir una cara a solo 32 números.
@@ -39,5 +39,6 @@ Tiempo real de entrenamiento: ~47 segundos en CPU (sin GPU).
 - `graficas/02_reconstruccion_holdout.png` — reconstrucción real de personas nunca vistas durante el entrenamiento.
 - `graficas/03_caras_generadas.png` — gráfica principal: 16 caras generadas desde ruido puro, ninguna corresponde a una foto real.
 - `graficas/04_interpolacion_latente.png` — transición real de una persona real a otra, en el espacio latente.
+- `graficas/overlays/` — las mismas 4 gráficas, recortadas en lienzo horizontal 16:9 (1920×1080), sin título/subtítulo/caption horneado, listas para usarse como overlay en edición de video.
 
 Ver [REFERENCIAS.md](REFERENCIAS.md) para citas completas y notas de honestidad metodológica.
