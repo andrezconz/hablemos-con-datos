@@ -21,6 +21,8 @@ Todo resultado presentado como real es reproducible desde este repositorio con d
 | [`minas-vs-rocas-svm/`](minas-vs-rocas-svm/) | Support Vector Machine, kernel lineal y radial/RBF (`e1071`) | 208 señales reales de sonar, 60 bandas de frecuencia (UCI, Gorman & Sejnowski) | Completo |
 | [`validacion-cruzada-knn/`](validacion-cruzada-knn/) | K-Nearest Neighbors (`class`), validación cruzada de 10 folds hecha a mano | 150 flores reales (`iris`, Anderson 1936 / Fisher 1936) | Completo |
 | [`rostros-nuevos-vae/`](rostros-nuevos-vae/) | Autoencoder Variacional (VAE), Keras/TensorFlow (Python) | 400 fotos reales de 40 personas (Olivetti Faces, AT&T Laboratories Cambridge) | Completo |
+| [`credito-gradient-boosting/`](credito-gradient-boosting/) | Random Forest vs. Gradient Boosting (`xgboost`) | 1.000 solicitudes reales de crédito (German Credit Data, Prof. Hofmann, UCI/OpenML) | Completo |
+| [`regularizacion-ridge-lasso/`](regularizacion-ridge-lasso/) | Ridge y Lasso (`glmnet`), estabilidad de coeficientes por bootstrap | 395 estudiantes reales (Student Performance, Cortez & Silva 2008, UCI) | Completo |
 
 Cada carpeta es autocontenida: trae el script que genera el resultado desde cero, los datos de entrada y salida en CSV/JSON, las gráficas generadas, y un `REFERENCIAS.md` con la fuente exacta de cada dato (enlace, licencia, fecha de descarga).
 
@@ -31,7 +33,7 @@ Los scripts son R (algunos con un prototipo o réplica en Python). Instala las d
 ```r
 install.packages(c("tidyverse", "glmnet", "randomForest", "rpart", "rpart.plot", "nnet",
                     "forecast", "corrplot", "scales", "ggrepel", "cluster", "haven",
-                    "survival", "broom", "countrycode", "e1071"))
+                    "survival", "broom", "countrycode", "e1071", "xgboost"))
 ```
 
 Para las carpetas que incluyen un notebook de Jupyter como réplica en Python:

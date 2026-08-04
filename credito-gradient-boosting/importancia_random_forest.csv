@@ -1,0 +1,11 @@
+variable,importancia,modelo
+checking_status,27.780205843964836,Random Forest
+credit_amount,21.93222713524669,Random Forest
+age,19.07745184060225,Random Forest
+purpose,18.324535158888764,Random Forest
+duration,18.14947135345682,Random Forest
+credit_history,12.887215780227478,Random Forest
+employment,12.45536739924723,Random Forest
+savings_status,12.007781764504342,Random Forest
+property_magnitude,11.140185652069869,Random Forest
+residence_since,7.4095856053383296,Random Forest

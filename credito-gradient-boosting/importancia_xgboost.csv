@@ -1,0 +1,11 @@
+variable,importancia,modelo
+checking_statusno checking,0.1958646197965011,XGBoost
+credit_amount,0.11903793658394696,XGBoost
+age,0.10103227957826753,XGBoost
+duration,0.10010290824930612,XGBoost
+credit_historycritical/other existing credit,0.04130191964267724,XGBoost
+checking_status>=200,0.041167212460442935,XGBoost
+other_payment_plansnone,0.04051099748383772,XGBoost
+employment4<=X<7,0.03327466331222602,XGBoost
+property_magnitudeno known property,0.03324086273311027,XGBoost
+savings_statusno known savings,0.030907985234032747,XGBoost
